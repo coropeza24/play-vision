@@ -274,9 +274,14 @@ elif page == "Analyze":
         with t_link:
             url = st.text_input("Video link", placeholder="https://www.youtube.com/watch?v=...  or a Dropbox / Drive / .mp4 link",
                                 label_visibility="collapsed")
-            st.caption("Most reliable: direct .mp4 links, Dropbox, and Google Drive files shared with \"anyone with "
-                       "the link\". Video-site links (Vimeo, X, Instagram, YouTube) work only when the site allows the "
-                       "download; YouTube often blocks it. Only analyze video you have the right to use.")
+            if HOSTED:
+                st.caption("Works with Google Drive files shared with \"anyone with the link\", Dropbox links and direct "
+                           ".mp4 links. YouTube links don't work on the online version (YouTube blocks downloads "
+                           "to servers), so upload the file instead. Only analyze video you have the right to use.")
+            else:
+                st.caption("Most reliable: direct .mp4 links, Dropbox, and Google Drive files shared with \"anyone with "
+                           "the link\". Video-site links (Vimeo, X, Instagram, YouTube) work only when the site allows the "
+                           "download; YouTube often blocks it. Only analyze video you have the right to use.")
             go_link = st.button("Fetch and analyze", key="go_link", disabled=not url.strip())
         with t_trk:
             @st.cache_data(ttl=60, show_spinner=False)
@@ -378,6 +383,11 @@ elif page == "Analyze":
         src = UPLOADS / f"{run_id}_{Path(up.name).name}"
         src.write_bytes(up.getbuffer())
         default_label = Path(up.name).stem
+    elif go_link and HOSTED and re.search(r"(^|//|\.)(youtube\.com|youtu\.be)/", url.strip(), re.I):
+        st.error("YouTube links don't work on the online version of Play Vision: YouTube blocks downloads to "
+                 "servers. Download the clip yourself and use Upload file, or put it in Google Drive (shared with "
+                 "\"anyone with the link\") and paste that link.")
+        st.stop()
     elif go_link:
         out_dir.mkdir(parents=True, exist_ok=True)
         bar = st.progress(0.0, text="Downloading")

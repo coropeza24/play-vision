@@ -243,6 +243,10 @@ def fetch_platform(url: str, dest_dir: str | Path, max_mb: int = 500, max_minute
         if "max_filesize" in low or "larger than" in low:
             raise SourceError(f"That video is over the {max_mb} MB limit. Use a shorter clip.") from e
         if "403" in low or "sign in to confirm" in low or "not a bot" in low or "forbidden" in low:
+            import os
+            if os.environ.get("PV_HOSTED") == "1":
+                raise SourceError("This site doesn't allow downloads to the online version of Play Vision. Download "
+                                  "the clip yourself and use Upload file, or share it from Google Drive.") from e
             raise SourceError("YouTube refused this download right now (it blocks repeated automated downloads). "
                               "Links you've already downloaded once are reused automatically. Otherwise wait a "
                               "while and try again, or upload the clip as a file.") from e
