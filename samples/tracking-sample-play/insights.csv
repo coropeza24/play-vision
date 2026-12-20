@@ -1,0 +1,20 @@
+frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
+3,0.3,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"2030,2031",,
+3,0.3,light_box,opportunity,offense,Light box (6 defenders). Favourable run look: give it to the back.,"2021,2022,2023,2024,2026,2027",,
+10,1.0,snap,info,both,Snap detected. Post-snap reads running.,,,
+10,1.0,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,54.0,27.0
+11,1.1,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 15 yd downfield.,,55.0,28.0
+18,1.8,open_receiver,opportunity,offense,#8 8 WIDE OPEN: 6.7 yd separation at 5 yd depth. Pass window.,1008,51.0,10.0
+18,1.8,open_receiver,opportunity,offense,#10 10 open: 4.7 yd separation at 4 yd depth. Pass window.,1010,49.9,34.3
+18,1.8,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 18 yd downfield. #10 10 is closest to attack it.,,58.0,29.3
+19,1.9,open_receiver,opportunity,offense,#9 9 open: 3.2 yd separation at 4 yd depth. Pass window.,1009,48.3,36.9
+23,2.3,open_receiver,opportunity,offense,#11 11 WIDE OPEN: 6.7 yd separation at 3 yd depth. Pass window.,1011,45.6,42.1
+24,2.4,int_window,warning,both,INT window: #26 26 sitting in the throwing lane to #10 10. Offense: don't force it. Defense: #26 26 can jump this route.,"2026,1010",46.0,28.0
+27,2.7,int_window,warning,both,INT window: #25 25 sitting in the throwing lane to #8 8. Offense: don't force it. Defense: #25 25 can jump this route.,"2025,1008",49.9,17.1
+29,2.9,int_window,warning,both,INT window: #26 26 sitting in the throwing lane to #9 9. Offense: don't force it. Defense: #26 26 can jump this route.,"2026,1009",46.0,28.0
+31,3.1,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 23 yd downfield. #10 10 is closest to attack it.,,63.0,29.9
+36,3.6,int_window,warning,both,INT window: #30 30 sitting in the throwing lane to #8 8. Offense: don't force it. Defense: #30 30 can jump this route.,"2030,1008",59.0,14.0
+38,3.8,int_window,warning,both,INT window: #28 28 sitting in the throwing lane to #8 8. Offense: don't force it. Defense: #28 28 can jump this route.,"2028,1008",65.8,11.1
+39,3.9,open_receiver,opportunity,offense,#10 10 WIDE OPEN: 12.9 yd separation at 18 yd depth. Pass window.,1010,63.8,26.7
+40,4.0,open_receiver,opportunity,offense,#8 8 open: 3.2 yd separation at 22 yd depth. Pass window.,1008,67.5,10.0
+43,4.3,catch_window,opportunity,offense,Ball in the air to #10 10: receiver wins the race to the catch point.,1010,60.0,28.0

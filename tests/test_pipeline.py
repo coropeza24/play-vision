@@ -246,3 +246,17 @@ def test_highlight_reel_reads_every_play(tmp_path):
     assert {"coverage_shell", "open_receiver"} <= kinds, kinds
     # arrows drawn from the start: velocities exist for players in early frames
     assert len(steps[8].analysis.velocities) >= 20
+
+
+def test_samples_roundtrip(tmp_path):
+    import pandas as pd
+    from nfl_vision.samples import load_manifest, load_sample, save_sample
+    vid = tmp_path / "v.mp4"
+    SyntheticPlay().write_video(str(vid))
+    ins = pd.DataFrame([{"frame": 1, "time_s": 0.1, "kind": "open_receiver", "severity": "opportunity",
+                         "side": "offense", "message": "x", "track_ids": "1", "x_yd": 1, "y_yd": 2}])
+    sid = save_sample("My Play!", "desc", "Game film", vid, ins, {"shell": "2high"}, root=tmp_path / "s")
+    assert sid == "my-play"
+    assert [m["id"] for m in load_manifest(tmp_path / "s")] == ["my-play"]
+    got = load_sample("my-play", tmp_path / "s")
+    assert got["summary"]["shell"] == "2high" and len(got["insights"]) == 1

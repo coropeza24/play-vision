@@ -1,0 +1,14 @@
+[
+ {
+  "id": "demo-pass-play",
+  "title": "Demo pass play",
+  "description": "Generated play: two-high shell, a safety bites outside and the slot runs into the hole. Shows open receivers, INT windows and the coverage hole.",
+  "tag": "Video read"
+ },
+ {
+  "id": "tracking-sample-play",
+  "title": "Tracking-data play (top-down)",
+  "description": "The same reads from player-tracking data, the format the NFL publishes for real games. Generated sample, not a real play.",
+  "tag": "Tracking data"
+ }
+]

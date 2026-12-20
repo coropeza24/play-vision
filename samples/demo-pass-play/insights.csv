@@ -1,0 +1,22 @@
+frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
+9,0.3,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"30,31",,
+9,0.3,light_box,opportunity,offense,Light box (6 defenders). Favourable run look: give it to the back.,"21,22,26,23,24,27",,
+35,1.17,snap,info,both,Snap detected. Post-snap reads running.,,,
+35,1.17,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 15 yd downfield.,,35.4,22.1
+43,1.43,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 16 yd downfield.,,36.4,23.2
+56,1.87,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 18 yd downfield. #10 is closest to attack it.,,38.4,23.3
+59,1.97,open_receiver,opportunity,offense,#8 WIDE OPEN: 6.4 yd separation at 6 yd depth. Pass window.,8,32.4,4.0
+59,1.97,open_receiver,opportunity,offense,#10 open: 3.7 yd separation at 5 yd depth. Pass window.,10,30.5,25.5
+59,1.97,open_receiver,opportunity,offense,#9 open: 3.6 yd separation at 4 yd depth. Pass window.,9,27.9,29.0
+60,2.0,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 18 yd downfield. #10 is closest to attack it.,,38.4,22.3
+72,2.4,open_receiver,opportunity,offense,#11 WIDE OPEN: 5.8 yd separation at 3 yd depth. Pass window.,11,25.7,36.8
+74,2.47,int_window,warning,both,INT window: #25 sitting in the throwing lane to #8. Offense: don't force it. Defense: #25 can jump this route.,"25,8",30.4,10.3
+74,2.47,int_window,warning,both,INT window: #26 sitting in the throwing lane to #10. Offense: don't force it. Defense: #26 can jump this route.,"26,10",25.7,22.1
+85,2.83,int_window,warning,both,INT window: #26 sitting in the throwing lane to #9. Offense: don't force it. Defense: #26 can jump this route.,"26,9",25.8,22.0
+94,3.13,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 23 yd downfield. #10 is closest to attack it.,,43.4,23.9
+97,3.23,int_window,warning,both,INT window: #30 sitting in the throwing lane to #8. Offense: don't force it. Defense: #30 can jump this route.,"30,8",38.8,7.8
+106,3.53,catch_window,opportunity,offense,Ball in the air to #10: receiver wins the race to the catch point.,10,35.6,20.3
+109,3.63,int_window,warning,both,INT window: #28 sitting in the throwing lane to #8. Offense: don't force it. Defense: #28 can jump this route.,"28,8",43.8,4.6
+119,3.97,open_receiver,opportunity,offense,#8 open: 3.2 yd separation at 21 yd depth. Pass window.,8,47.2,4.1
+119,3.97,open_receiver,opportunity,offense,#10 WIDE OPEN: 13.0 yd separation at 18 yd depth. Pass window.,10,44.0,20.1
+129,4.3,catch_window,opportunity,offense,Ball in the air to #8: receiver wins the race to the catch point.,8,43.8,20.3

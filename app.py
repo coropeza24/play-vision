@@ -31,6 +31,7 @@ from nfl_vision.sources import SourceError, fetch_video, parse_time, trim_video,
 from nfl_vision.nfl_teams import BY_ABBR, detect_teams
 from nfl_vision.synthetic import VSTRETCH, ReplayDetector, SyntheticPlay
 from nfl_vision import tracking as trk
+from nfl_vision.samples import load_manifest, load_sample
 
 st.set_page_config(page_title="Play Vision", layout="wide", initial_sidebar_state="expanded")
 st.markdown(ui.CSS, unsafe_allow_html=True)
@@ -160,7 +161,7 @@ with st.sidebar:
                    "anyone with the link can open it.")
     html('<div class="nav-label">Workspace</div>')
     page = st.radio("Navigation", ["Overview", "Analyze", "Film library", "Team report", "Roster"],
-                    label_visibility="collapsed", key="nav")
+                    index=1 if HOSTED else 0, label_visibility="collapsed", key="nav")
 
     html('<div class="nav-label">Settings</div>')
     with st.expander("Model"):
@@ -224,7 +225,8 @@ def render_results(res: dict):
     items = ins.sort_values("time_s").to_dict("records") if len(ins) else []
     with left.container(key="card_replay"):
         html(ui.card_title("Annotated replay", res["label"]))
-        st.video(str(to_browser_mp4(Path(res["annotated"]))))
+        _vid = Path(res["annotated"])
+        st.video(str(_vid if _vid.parts[:1] == ("samples",) else to_browser_mp4(_vid)))
         components.html(ui.timeline_html(items), height=52)
         b1, b2 = st.columns(2)
         b1.download_button("Download video", Path(res["annotated"]).read_bytes(),
@@ -266,14 +268,35 @@ elif page == "Analyze":
 
     with st.container(key="card_source"):
         html(ui.card_title("Source"))
-        t_file, t_link, t_trk, t_demo = st.tabs(["Upload file", "Paste link", "NFL tracking data", "Demo play"])
+        SAMPLES = load_manifest()
+        tab_names = (["Sample plays"] if SAMPLES else []) + ["Upload file", "Paste link", "NFL tracking data", "Demo play"]
+        _tabs = st.tabs(tab_names)
+        if SAMPLES:
+            t_samples, t_file, t_link, t_trk, t_demo = _tabs
+        else:
+            t_samples = None
+            t_file, t_link, t_trk, t_demo = _tabs
+        picked_sample = None
+        if t_samples is not None:
+            with t_samples:
+                st.caption("Plays that are already analyzed: pick one to watch the read instantly. "
+                           "Then try your own film with Upload file.")
+                cols = st.columns(2, gap="small")
+                for i, smp in enumerate(SAMPLES):
+                    with cols[i % 2].container(key=f"card_sample_{i}"):
+                        html(f'<span class="tag accent">{ui.esc(smp.get("tag", ""))}</span>'
+                             f'<div style="font-weight:600;font-size:15px;margin:6px 0 4px">{ui.esc(smp["title"])}</div>'
+                             f'<div class="row-meta" style="margin-bottom:10px">{ui.esc(smp.get("description", ""))}</div>')
+                        if st.button("Watch", key=f"sample_{smp['id']}"):
+                            picked_sample = smp
         with t_file:
             up = st.file_uploader("Video file", type=["mp4", "mov", "avi", "mkv", "m4v"],
                                   label_visibility="collapsed")
             go_file = st.button("Analyze clip", key="go_file", disabled=up is None)
         with t_link:
-            url = st.text_input("Video link", placeholder="https://www.youtube.com/watch?v=...  or a Dropbox / Drive / .mp4 link",
-                                label_visibility="collapsed")
+            url = st.text_input("Video link", label_visibility="collapsed",
+                                placeholder=("https://drive.google.com/file/d/...  or a Dropbox / .mp4 link" if HOSTED else
+                                             "https://www.youtube.com/watch?v=...  or a Dropbox / Drive / .mp4 link"))
             if HOSTED:
                 st.caption("Works with Google Drive files shared with \"anyone with the link\", Dropbox links and direct "
                            ".mp4 links. YouTube links don't work on the online version (YouTube blocks downloads "
@@ -377,6 +400,12 @@ elif page == "Analyze":
     run_id = uuid.uuid4().hex[:8]
     out_dir = OUTPUTS / run_id
     src, detector, demo = None, None, False
+
+    if picked_sample is not None:
+        _smp = load_sample(picked_sample["id"])
+        st.session_state["last_run"] = {"run_id": picked_sample["id"], "summary": _smp["summary"],
+                                        "insights": _smp["insights"], "annotated": _smp["annotated"],
+                                        "label": picked_sample["title"]}
 
     if go_file and up is not None:
         out_dir.mkdir(parents=True, exist_ok=True)

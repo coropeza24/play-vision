@@ -1,0 +1,22 @@
+{
+ "offense_team": "A",
+ "direction": 1,
+ "snap_frame": 10,
+ "shell": "2high",
+ "box": 6,
+ "rushers": 0,
+ "insight_counts": {
+  "coverage_shell": 1,
+  "light_box": 1,
+  "snap": 1,
+  "soft_spot": 4,
+  "open_receiver": 6,
+  "int_window": 5,
+  "catch_window": 1
+ },
+ "plays": 1,
+ "teams": {
+  "A": "OFF",
+  "B": "DEF"
+ }
+}
