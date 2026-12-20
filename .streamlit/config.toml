@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#5B6CFF"
+backgroundColor = "#0A0B0F"
+secondaryBackgroundColor = "#171A22"
+textColor = "#E8EAF0"
+font = "sans serif"
+
+[server]
+headless = true          # no email prompt; the setup script opens the browser
+maxUploadSize = 500      # MB
+
+[browser]
+gatherUsageStats = false

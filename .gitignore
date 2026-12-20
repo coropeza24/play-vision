@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+data/film.db
+data/uploads/
+data/outputs/
+data/cache/
+data/workspaces/
+data/tracking/
+*.pt
+.DS_Store
