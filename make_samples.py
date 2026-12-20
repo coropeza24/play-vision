@@ -32,8 +32,11 @@ from nfl_vision.synthetic import VSTRETCH, ReplayDetector, SyntheticPlay
 def run_video(video: Path, out: Path, detector=None, vstretch=1.8):
     cfg = PipelineConfig(realtime=False, vertical_stretch=vstretch, analyzer=AnalyzerConfig())
     pipe = PlayVisionPipeline(cfg, detector=detector)
-    for _ in pipe.run(str(video), str(out)):
-        pass
+    import time
+    t0 = time.time()
+    for i, _ in enumerate(pipe.run(str(video), str(out)), 1):
+        if i % 300 == 0:
+            print(f"   {i} frames analyzed ({time.time() - t0:.0f}s)", flush=True)
     return pipe.insights_frame(), pipe.analyzer.summary()
 
 

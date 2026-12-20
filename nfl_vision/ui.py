@@ -102,6 +102,26 @@ section[data-testid="stSidebar"] [data-testid="stExpander"] summary p { font-siz
 [data-testid="stDataFrame"] { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
 [data-testid="stAlert"] { border-radius: 4px; }
 hr { border-color: var(--line); }
+/* ---------- light main area (sidebar and cards stay dark) ---------- */
+.stApp, [data-testid="stMain"], [data-testid="stAppViewContainer"] { background: #FFFFFF; }
+[data-testid="stMain"] { color: #14161C; }
+[data-testid="stMain"] p, [data-testid="stMain"] li, [data-testid="stMain"] label,
+[data-testid="stMain"] .stMarkdown { color: #14161C; }
+[data-testid="stMain"] [data-testid="stCaptionContainer"], [data-testid="stMain"] [data-testid="stCaptionContainer"] p { color: #5A6070; }
+[data-testid="stMain"] [data-testid="stAlert"] p { color: #14161C; }
+.page-head h1 { color: #0E1016; }
+.page-head p { color: #5A6070; }
+[class*="st-key-card"], .kpi { box-shadow: 0 1px 2px rgba(16,18,24,.10), 0 4px 14px rgba(16,18,24,.08); }
+/* inside dark cards: light text again */
+[data-testid="stMain"] [class*="st-key-card"], [data-testid="stMain"] [class*="st-key-card"] p,
+[data-testid="stMain"] [class*="st-key-card"] li, [data-testid="stMain"] [class*="st-key-card"] label,
+[data-testid="stMain"] [class*="st-key-card"] .stMarkdown,
+[data-testid="stMain"] [class*="st-key-card"] [data-testid="stAlert"] p { color: var(--text); }
+[data-testid="stMain"] [class*="st-key-card"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] [class*="st-key-card"] [data-testid="stCaptionContainer"] p { color: var(--muted); }
+[data-testid="stMain"] .stTabs [data-testid="stTab"] p { color: var(--muted); }
+[data-testid="stMain"] .stTabs [data-testid="stTab"][aria-selected="true"] p { color: var(--text); }
+[data-testid="stMain"] .stButton > button p, [data-testid="stMain"] .stDownloadButton > button p { color: #fff; }
 </style>
 """
 
