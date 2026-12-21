@@ -48,7 +48,7 @@ class AnalyzerConfig:
     max_speed: float = 8.5               # yd/s, used for time-to-reach
     insight_cooldown_s: float = 2.0
     history_len: int = 12
-    min_players: int = 10                # need this many players in view to read the play
+    min_players: int = 8                 # need this many players in view to read the play
 
 
 class TrackState:

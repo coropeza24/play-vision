@@ -1,17 +1,34 @@
 frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
-9,0.3,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"5,6",,
-9,0.3,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,17,,
-11,0.37,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"12,14,17",,
-12,0.4,light_box,opportunity,offense,Light box (0 defenders). Favourable run look: give it to the back.,,,
-18,0.6,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,6,,
-54,1.8,snap,info,both,Snap detected. Post-snap reads running.,,,
-54,1.8,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 11 yd downfield.,,9.6,15.0
-58,1.94,run_lane,opportunity,offense,"Run lane: 5.5 yd gap in the front, 3 yd right of the ball.",,20.6,20.9
-63,2.1,run_lane,opportunity,offense,"Run lane: 6.0 yd gap in the front, 3 yd left of the ball.",,20.6,15.7
-69,2.3,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 6 yd downfield.,,14.6,16.6
-72,2.4,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 9 yd downfield.,,11.6,12.1
-100,3.34,open_receiver,opportunity,offense,#171 WIDE OPEN: 8.8 yd separation at 4 yd depth. Pass window.,171,9.0,30.3
-100,3.34,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 15 yd downfield. #171 is closest to attack it.,,5.6,9.5
+10,0.33,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,6,,
+10,0.33,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,17,,
+11,0.37,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"5,6",,
+11,0.37,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"12,14",,
+53,1.77,snap,info,both,Snap detected. Post-snap reads running.,,,
+53,1.77,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 9 yd downfield.,,9.5,10.3
+54,1.8,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 9 yd downfield.,,9.5,15.0
+59,1.97,run_lane,opportunity,offense,"Run lane: 5.7 yd gap in the front, 3 yd left of the ball.",,18.5,15.3
+69,2.3,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 4 yd downfield.,,14.5,16.6
+71,2.37,run_lane,opportunity,offense,"Run lane: 3.4 yd gap in the front, 1 yd left of the ball.",,18.5,20.2
+83,2.77,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 5 yd downfield.,,13.5,19.0
+94,3.14,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield.,,15.5,23.8
+96,3.2,catch_window,opportunity,offense,Ball in the air to #115: receiver wins the race to the catch point.,115,21.0,26.1
+97,3.24,catch_window,opportunity,offense,Ball in the air to #171: receiver wins the race to the catch point.,171,36.2,16.9
+100,3.34,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 13 yd downfield.,,5.5,9.5
+104,3.47,open_receiver,opportunity,offense,#219 WIDE OPEN: 13.2 yd separation at 7 yd depth. Pass window.,219,-3.5,21.5
+105,3.5,int_window,warning,both,INT window: #64 sitting in the throwing lane to #171. Offense: don't force it. Defense: #64 can jump this route.,"64,171",11.7,25.4
+107,3.57,open_receiver,opportunity,offense,#171 WIDE OPEN: 7.4 yd separation at 4 yd depth. Pass window.,171,6.7,23.8
+107,3.57,int_window,warning,both,INT window: #249 sitting in the throwing lane to #171. Offense: don't force it. Defense: #249 can jump this route.,"249,171",18.7,25.4
+109,3.64,int_window,warning,both,INT window: #269 sitting in the throwing lane to #171. Offense: don't force it. Defense: #269 can jump this route.,"269,171",11.0,25.2
+109,3.64,int_window,warning,both,INT window: #115 sitting in the throwing lane to #219. Offense: don't force it. Defense: #115 can jump this route.,"115,219",10.5,28.3
+110,3.67,int_window,warning,both,INT window: #115 sitting in the throwing lane to #171. Offense: don't force it. Defense: #115 can jump this route.,"115,171",10.0,26.4
+110,3.67,int_window,warning,both,INT window: #249 sitting in the throwing lane to #219. Offense: don't force it. Defense: #249 can jump this route.,"249,219",5.9,27.3
+111,3.7,int_window,warning,both,INT window: #269 sitting in the throwing lane to #219. Offense: don't force it. Defense: #269 can jump this route.,"269,219",0.3,24.9
+111,3.7,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 6 yd downfield. #171 is closest to attack it.,,12.5,11.4
+114,3.8,run_lane,opportunity,offense,"Run lane: 7.4 yd gap in the front, 2 yd left of the ball.",,18.5,22.6
+114,3.8,open_receiver,opportunity,offense,#313 WIDE OPEN: 11.0 yd separation at 8 yd depth. Pass window.,313,2.1,10.2
+114,3.8,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 11 yd downfield. #313 is closest to attack it.,,7.5,15.6
+118,3.94,int_window,warning,both,INT window: #328 sitting in the throwing lane to #219. Offense: don't force it. Defense: #328 can jump this route.,"328,219",-9.2,22.3
+155,5.17,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 6 yd downfield.,,12.5,4.2
 470,15.68,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"970,971,972,976",,
 470,15.68,light_box,opportunity,offense,Light box (4 defenders). Favourable run look: give it to the back.,"974,979,981,984",,
 484,16.15,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"974,979,981",,
@@ -52,48 +69,76 @@ frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
 571,19.05,int_window,warning,both,INT window: #1064 sitting in the throwing lane to #1159. Offense: don't force it. Defense: #1064 can jump this route.,"1064,1159",13.7,23.1
 574,19.15,int_window,warning,both,INT window: #1132 sitting in the throwing lane to #1153. Offense: don't force it. Defense: #1132 can jump this route.,"1132,1153",28.5,23.2
 578,19.29,int_window,warning,both,INT window: #974 sitting in the throwing lane to #1159. Offense: don't force it. Defense: #974 can jump this route.,"974,1159",8.9,16.9
-869,29.0,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"2349,2350,2351,2357,2356",,
+584,19.49,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 3 yd downfield. #984 is closest to attack it.,,24.0,37.5
+587,19.59,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #984 is closest to attack it.,,24.0,16.2
+635,21.19,open_receiver,opportunity,offense,#1403 open: 4.6 yd separation at 7 yd depth. Pass window.,1403,31.8,14.9
+635,21.19,open_receiver,opportunity,offense,#1422 WIDE OPEN: 9.6 yd separation at 25 yd depth. Pass window.,1422,3.1,19.2
+635,21.19,open_receiver,opportunity,offense,#1428 WIDE OPEN: 5.2 yd separation at 22 yd depth. Pass window.,1428,8.8,16.9
+635,21.19,int_window,warning,both,INT window: #1445 sitting in the throwing lane to #1459. Offense: don't force it. Defense: #1445 can jump this route.,"1445,1459",25.7,16.3
+635,21.19,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 20 yd downfield. #1422 is closest to attack it.,,7.0,27.9
+636,21.22,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 20 yd downfield. #1422 is closest to attack it.,,7.0,26.9
+637,21.25,int_window,warning,both,INT window: #1448 sitting in the throwing lane to #1428. Offense: don't force it. Defense: #1448 can jump this route.,"1448,1428",15.5,18.7
+638,21.29,open_receiver,opportunity,offense,#1541 open: 4.1 yd separation at 14 yd depth. Pass window.,1541,21.2,15.0
+638,21.29,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 19 yd downfield. #1428 is closest to attack it.,,8.0,27.0
+869,29.0,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"2349,2351,2356",,
 869,29.0,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,2353,,
 878,29.3,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"2353,2384",,
 910,30.36,snap,info,both,Snap detected. Post-snap reads running.,,,
 910,30.36,run_lane,opportunity,offense,"Run lane: 9.4 yd gap in the front, 1 yd right of the ball.",,21.8,19.4
 910,30.36,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 19 yd downfield.,,2.8,23.0
 911,30.4,run_lane,opportunity,offense,"Run lane: 3.1 yd gap in the front, 5 yd left of the ball.",,21.8,16.2
-913,30.46,run_lane,opportunity,offense,"Run lane: 7.0 yd gap in the front, 2 yd right of the ball.",,21.8,21.0
+912,30.43,run_lane,opportunity,offense,"Run lane: 9.6 yd gap in the front, 1 yd right of the ball.",,21.8,19.6
+912,30.43,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield.,,18.8,33.0
 915,30.53,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 20 yd downfield.,,1.8,23.8
-919,30.66,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 4 yd downfield.,,17.8,33.5
 920,30.7,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 7 yd downfield. #2435 is closest to attack it.,,14.8,33.5
-939,31.33,open_receiver,opportunity,offense,#2468 open: 4.8 yd separation at 17 yd depth. Pass window.,2468,-11.6,11.5
-939,31.33,open_receiver,opportunity,offense,#2435 WIDE OPEN: 8.4 yd separation at 17 yd depth. Pass window.,2435,-13.3,33.1
-939,31.33,open_receiver,opportunity,offense,#2504 WIDE OPEN: 7.4 yd separation at 5 yd depth. Pass window.,2504,5.7,16.6
-939,31.33,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #2504 is closest to attack it.,,18.8,12.7
-942,31.43,int_window,warning,both,INT window: #2473 sitting in the throwing lane to #2468. Offense: don't force it. Defense: #2473 can jump this route.,"2473,2468",-1.4,16.4
+934,31.16,open_receiver,opportunity,offense,#2468 WIDE OPEN: 9.0 yd separation at 14 yd depth. Pass window.,2468,-11.6,8.5
+934,31.16,int_window,warning,both,INT window: #2349 sitting in the throwing lane to #2435. Offense: don't force it. Defense: #2349 can jump this route.,"2349,2435",-7.8,38.7
+935,31.2,int_window,warning,both,INT window: #2473 sitting in the throwing lane to #2468. Offense: don't force it. Defense: #2473 can jump this route.,"2473,2468",-0.9,12.6
+935,31.2,open_receiver,opportunity,offense,#2435 WIDE OPEN: 7.1 yd separation at 14 yd depth. Pass window.,2435,-13.7,39.6
+935,31.2,int_window,warning,both,INT window: #2365 sitting in the throwing lane to #2435. Offense: don't force it. Defense: #2365 can jump this route.,"2365,2435",-5.4,35.4
+937,31.26,run_lane,opportunity,offense,"Run lane: 3.3 yd gap in the front, 8 yd right of the ball.",,21.8,24.6
+937,31.26,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #2468 is closest to attack it.,,18.8,12.5
+938,31.3,open_receiver,opportunity,offense,#2504 WIDE OPEN: 8.8 yd separation at 5 yd depth. Pass window.,2504,6.8,19.3
 943,31.46,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 22 yd downfield. #2468 is closest to attack it.,,-0.2,1.5
-948,31.63,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 7 yd downfield. #2504 is closest to attack it.,,14.8,1.7
-949,31.66,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 18 yd downfield. #2504 is closest to attack it.,,3.8,27.7
+945,31.53,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 16 yd downfield. #2504 is closest to attack it.,,5.8,28.5
+946,31.56,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 6 yd downfield. #2504 is closest to attack it.,,15.8,1.7
+951,31.73,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 18 yd downfield. #2504 is closest to attack it.,,3.8,1.6
 952,31.77,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 14 yd downfield. #2504 is closest to attack it.,,7.8,27.7
-954,31.83,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 13 yd downfield. #2504 is closest to attack it.,,8.8,26.7
-956,31.9,run_lane,opportunity,offense,"Run lane: 14.1 yd gap in the front, 1 yd left of the ball.",,21.8,11.0
-963,32.13,int_window,warning,both,INT window: #2524 sitting in the throwing lane to #2504. Offense: don't force it. Defense: #2524 can jump this route.,"2524,2504",10.1,5.5
-972,32.43,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 9 yd downfield. #2504 is closest to attack it.,,12.8,25.8
-1347,44.94,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield.,,18.8,36.4
-1360,45.38,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 14 yd downfield.,,7.8,9.4
-1404,46.85,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield.,,18.8,17.0
-1405,46.88,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield.,,18.8,21.8
-1417,47.28,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 13 yd downfield.,,8.8,42.0
-1419,47.35,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 13 yd downfield. #4392 is closest to attack it.,,8.8,13.0
-1423,47.48,open_receiver,opportunity,offense,#4392 open: 3.1 yd separation at 6 yd depth. Pass window.,4392,12.7,26.3
+953,31.8,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 14 yd downfield. #2504 is closest to attack it.,,7.8,26.7
+966,32.23,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 9 yd downfield. #2504 is closest to attack it.,,12.8,2.8
+973,32.47,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 9 yd downfield. #2504 is closest to attack it.,,12.8,25.6
+982,32.77,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield. #2504 is closest to attack it.,,18.8,2.8
+990,33.03,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield. #2504 is closest to attack it.,,18.8,2.4
+990,33.03,catch_window,opportunity,offense,Ball in the air to #2517: receiver wins the race to the catch point.,2517,38.2,26.0
+991,33.07,catch_window,opportunity,offense,Ball in the air to #2631: receiver wins the race to the catch point.,2631,23.3,26.2
+999,33.33,open_receiver,opportunity,offense,#2504 WIDE OPEN: 18.8 yd separation at 19 yd depth. Pass window.,2504,3.9,8.4
+1030,34.37,open_receiver,opportunity,offense,#2846 WIDE OPEN: 7.4 yd separation at 15 yd depth. Pass window.,2846,12.2,16.9
+1030,34.37,open_receiver,opportunity,offense,#2885 WIDE OPEN: 10.9 yd separation at 11 yd depth. Pass window.,2885,16.9,14.9
+1030,34.37,open_receiver,opportunity,offense,#2906 WIDE OPEN: 10.1 yd separation at 9 yd depth. Pass window.,2906,17.9,16.9
+1030,34.37,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 3 yd downfield. #2906 is closest to attack it.,,18.8,13.7
+1036,34.57,int_window,warning,both,INT window: #2969 sitting in the throwing lane to #2936. Offense: don't force it. Defense: #2969 can jump this route.,"2969,2936",16.4,14.9
+1036,34.57,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 21 yd downfield. #2846 is closest to attack it.,,0.8,26.9
+1036,34.57,catch_window,opportunity,offense,Ball in the air to #2846: receiver wins the race to the catch point.,2846,2.1,18.9
+1040,34.7,open_receiver,opportunity,offense,#2936 WIDE OPEN: 8.4 yd separation at 10 yd depth. Pass window.,2936,15.9,15.4
+1040,34.7,open_receiver,opportunity,offense,#2984 WIDE OPEN: 9.0 yd separation at 6 yd depth. Pass window.,2984,21.1,16.3
+1347,44.94,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,7.8,9.4
+1364,45.51,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield.,,18.8,16.6
+1393,46.48,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield.,,18.8,21.6
+1408,46.98,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,7.8,11.8
+1412,47.11,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 13 yd downfield.,,8.8,12.6
+1420,47.38,open_receiver,opportunity,offense,#4392 open: 3.3 yd separation at 5 yd depth. Pass window.,4392,11.3,27.6
 1423,47.48,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 13 yd downfield. #4392 is closest to attack it.,,8.8,28.6
 1424,47.51,open_receiver,opportunity,offense,#4357 open: 3.6 yd separation at 4 yd depth. Pass window.,4357,15.5,15.7
-1424,47.51,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 13 yd downfield. #4357 is closest to attack it.,,8.8,9.1
 1425,47.55,open_receiver,opportunity,offense,#4343 open: 4.2 yd separation at 4 yd depth. Pass window.,4343,15.8,26.4
 1428,47.65,int_window,warning,both,INT window: #4361 sitting in the throwing lane to #4392. Offense: don't force it. Defense: #4361 can jump this route.,"4361,4392",12.7,24.8
 1429,47.68,int_window,warning,both,INT window: #4372 sitting in the throwing lane to #4392. Offense: don't force it. Defense: #4372 can jump this route.,"4372,4392",12.5,22.0
 1429,47.68,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 6 yd downfield. #4392 is closest to attack it.,,15.8,7.9
 1431,47.75,open_receiver,opportunity,offense,#4419 WIDE OPEN: 8.4 yd separation at 5 yd depth. Pass window.,4419,6.4,34.5
+1432,47.78,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #4357 is closest to attack it.,,18.8,16.3
 1433,47.81,int_window,warning,both,INT window: #4361 sitting in the throwing lane to #4419. Offense: don't force it. Defense: #4361 can jump this route.,"4361,4419",14.7,26.3
 1435,47.88,open_receiver,opportunity,offense,#4433 WIDE OPEN: 7.9 yd separation at 6 yd depth. Pass window.,4433,16.6,19.3
 1437,47.95,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 4 yd downfield. #4433 is closest to attack it.,,17.8,10.1
+1438,47.98,int_window,warning,both,INT window: #4440 sitting in the throwing lane to #4419. Offense: don't force it. Defense: #4440 can jump this route.,"4440,4419",23.4,27.1
 1445,48.21,int_window,warning,both,INT window: #4449 sitting in the throwing lane to #4419. Offense: don't force it. Defense: #4449 can jump this route.,"4449,4419",17.5,26.6
 1449,48.35,open_receiver,opportunity,offense,#4361 open: 4.5 yd separation at 8 yd depth. Pass window.,4361,12.7,26.6
 1449,48.35,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield. #4419 is closest to attack it.,,18.8,30.3
@@ -101,23 +146,28 @@ frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
 1450,48.38,open_receiver,opportunity,offense,#4463 WIDE OPEN: 6.4 yd separation at 9 yd depth. Pass window.,4463,5.1,16.7
 1452,48.45,open_receiver,opportunity,offense,#4466 open: 3.6 yd separation at 3 yd depth. Pass window.,4466,17.2,20.4
 1459,48.68,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield. #4419 is closest to attack it.,,18.8,27.5
+1460,48.72,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 15 yd downfield. #4361 is closest to attack it.,,6.8,17.2
 1462,48.78,open_receiver,opportunity,offense,#4480 WIDE OPEN: 10.2 yd separation at 13 yd depth. Pass window.,4480,-0.7,7.4
 1463,48.82,int_window,warning,both,INT window: #4449 sitting in the throwing lane to #4480. Offense: don't force it. Defense: #4449 can jump this route.,"4449,4480",11.2,19.6
+1466,48.92,open_receiver,opportunity,offense,#4482 WIDE OPEN: 6.3 yd separation at 10 yd depth. Pass window.,4482,12.6,23.7
 1468,48.98,int_window,warning,both,INT window: #4482 sitting in the throwing lane to #4466. Offense: don't force it. Defense: #4482 can jump this route.,"4482,4466",10.8,23.1
 1468,48.98,int_window,warning,both,INT window: #4482 sitting in the throwing lane to #4361. Offense: don't force it. Defense: #4482 can jump this route.,"4482,4361",10.8,23.1
-1469,49.02,open_receiver,opportunity,offense,#4482 WIDE OPEN: 5.6 yd separation at 10 yd depth. Pass window.,4482,11.1,23.8
 1470,49.05,int_window,warning,both,INT window: #4490 sitting in the throwing lane to #4480. Offense: don't force it. Defense: #4490 can jump this route.,"4490,4480",6.8,21.0
 1471,49.08,int_window,warning,both,INT window: #4361 sitting in the throwing lane to #4480. Offense: don't force it. Defense: #4361 can jump this route.,"4361,4480",7.9,20.6
 1471,49.08,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield. #4466 is closest to attack it.,,18.8,7.1
 1472,49.12,int_window,warning,both,INT window: #4411 sitting in the throwing lane to #4480. Offense: don't force it. Defense: #4411 can jump this route.,"4411,4480",12.8,23.0
+1475,49.22,int_window,warning,both,INT window: #4498 sitting in the throwing lane to #4466. Offense: don't force it. Defense: #4498 can jump this route.,"4498,4466",14.5,21.5
+1475,49.22,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 17 yd downfield. #4480 is closest to attack it.,,4.8,5.8
 1479,49.35,soft_spot,warning,defense,Coverage hole: 19 yd of empty space 6 yd downfield. #4466 is closest to attack it.,,15.8,5.0
-1498,49.98,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield. #4482 is closest to attack it.,,18.8,35.5
+1480,49.38,int_window,warning,both,INT window: #4419 sitting in the throwing lane to #4480. Offense: don't force it. Defense: #4419 can jump this route.,"4419,4480",5.3,24.8
+1489,49.68,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #4482 is closest to attack it.,,18.8,33.3
 1499,50.02,open_receiver,opportunity,offense,#4532 WIDE OPEN: 6.7 yd separation at 18 yd depth. Pass window.,4532,0.9,42.5
 1501,50.08,open_receiver,opportunity,offense,#4538 WIDE OPEN: 7.5 yd separation at 12 yd depth. Pass window.,4538,9.9,26.7
 1501,50.08,open_receiver,opportunity,offense,#4536 WIDE OPEN: 7.8 yd separation at 14 yd depth. Pass window.,4536,11.1,24.4
 1504,50.18,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #4482 is closest to attack it.,,18.8,37.7
 1512,50.45,int_window,warning,both,INT window: #4466 sitting in the throwing lane to #4536. Offense: don't force it. Defense: #4466 can jump this route.,"4466,4536",9.7,24.6
-1516,50.58,int_window,warning,both,INT window: #4565 sitting in the throwing lane to #4536. Offense: don't force it. Defense: #4565 can jump this route.,"4565,4536",12.5,24.0
+1515,50.55,int_window,warning,both,INT window: #4565 sitting in the throwing lane to #4536. Offense: don't force it. Defense: #4565 can jump this route.,"4565,4536",12.4,23.7
+1517,50.62,int_window,warning,both,INT window: #4565 sitting in the throwing lane to #4568. Offense: don't force it. Defense: #4565 can jump this route.,"4565,4568",11.9,23.9
 1519,50.68,open_receiver,opportunity,offense,#4559 WIDE OPEN: 7.2 yd separation at 13 yd depth. Pass window.,4559,9.4,14.9
 1520,50.72,open_receiver,opportunity,offense,#4568 open: 4.0 yd separation at 8 yd depth. Pass window.,4568,7.8,23.6
 1522,50.78,int_window,warning,both,INT window: #4522 sitting in the throwing lane to #4536. Offense: don't force it. Defense: #4522 can jump this route.,"4522,4536",16.0,28.3
@@ -126,11 +176,17 @@ frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
 1527,50.95,open_receiver,opportunity,offense,#4565 WIDE OPEN: 5.2 yd separation at 9 yd depth. Pass window.,4565,16.4,16.5
 1530,51.05,int_window,warning,both,INT window: #4480 sitting in the throwing lane to #4586. Offense: don't force it. Defense: #4480 can jump this route.,"4480,4586",2.0,23.0
 1531,51.08,int_window,warning,both,INT window: #4532 sitting in the throwing lane to #4565. Offense: don't force it. Defense: #4532 can jump this route.,"4532,4565",11.3,18.3
-1532,51.12,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 8 yd downfield. #4536 is closest to attack it.,,13.8,28.0
-1576,52.59,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield.,,18.8,30.8
+1531,51.08,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 8 yd downfield. #4536 is closest to attack it.,,13.8,28.3
+1533,51.15,int_window,warning,both,INT window: #4522 sitting in the throwing lane to #4565. Offense: don't force it. Defense: #4522 can jump this route.,"4522,4565",21.8,22.7
+1543,51.48,int_window,warning,both,INT window: #4532 sitting in the throwing lane to #4536. Offense: don't force it. Defense: #4532 can jump this route.,"4532,4536",16.7,23.2
+1543,51.48,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 5 yd downfield. #4565 is closest to attack it.,,16.8,16.0
+1548,51.65,open_receiver,opportunity,offense,#4667 WIDE OPEN: 5.2 yd separation at 21 yd depth. Pass window.,4667,0.9,30.5
+1548,51.65,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 11 yd downfield. #4536 is closest to attack it.,,10.8,13.5
+1551,51.75,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 4 yd downfield. #4536 is closest to attack it.,,17.8,29.1
+1552,51.79,open_receiver,opportunity,offense,#4689 WIDE OPEN: 6.0 yd separation at 17 yd depth. Pass window.,4689,10.0,31.3
 1597,53.29,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 10 yd downfield.,,11.8,1.5
 1605,53.55,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 15 yd downfield.,,6.8,1.5
-1636,54.59,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield.,,18.8,30.5
+1611,53.75,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 4 yd downfield.,,17.8,31.0
 1653,55.16,open_receiver,opportunity,offense,#4895 WIDE OPEN: 6.2 yd separation at 3 yd depth. Pass window.,4895,12.0,10.3
 1653,55.16,open_receiver,opportunity,offense,#4925 open: 3.4 yd separation at 4 yd depth. Pass window.,4925,7.3,26.0
 1658,55.32,open_receiver,opportunity,offense,#4911 WIDE OPEN: 8.9 yd separation at 3 yd depth. Pass window.,4911,9.4,31.3
@@ -143,291 +199,411 @@ frame,time_s,kind,severity,side,message,track_ids,x_yd,y_yd
 1670,55.72,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 6 yd downfield. #4911 is closest to attack it.,,15.8,27.5
 1671,55.76,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 6 yd downfield. #4936 is closest to attack it.,,15.8,2.5
 1674,55.86,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 22 yd downfield. #4936 is closest to attack it.,,-0.2,2.8
-1693,56.49,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 10 yd downfield. #4911 is closest to attack it.,,11.8,23.1
-1695,56.56,int_window,warning,both,INT window: #5043 sitting in the throwing lane to #5022. Offense: don't force it. Defense: #5043 can jump this route.,"5043,5022",16.0,5.7
+1675,55.89,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 3 yd downfield. #4911 is closest to attack it.,,18.8,28.2
+1679,56.02,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 3 yd downfield. #4936 is closest to attack it.,,18.8,23.8
+1680,56.06,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 10 yd downfield. #4911 is closest to attack it.,,11.8,24.3
+1683,56.16,int_window,warning,both,INT window: #4995 sitting in the throwing lane to #4936. Offense: don't force it. Defense: #4995 can jump this route.,"4995,4936",0.2,17.4
+1683,56.16,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 5 yd downfield. #4936 is closest to attack it.,,16.8,12.7
 1698,56.66,open_receiver,opportunity,offense,#5041 WIDE OPEN: 5.9 yd separation at 15 yd depth. Pass window.,5041,4.9,17.7
-1707,56.96,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 16 yd downfield.,,5.8,3.2
-1709,57.02,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 7 yd downfield. #5041 is closest to attack it.,,14.8,16.2
-1710,57.06,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield. #5041 is closest to attack it.,,18.8,10.2
+1707,56.96,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 16 yd downfield.,,5.8,3.5
 1712,57.12,int_window,warning,both,INT window: #5089 sitting in the throwing lane to #5041. Offense: don't force it. Defense: #5089 can jump this route.,"5089,5041",10.5,19.3
 1716,57.26,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield. #5041 is closest to attack it.,,7.8,3.6
-1750,58.39,open_receiver,opportunity,offense,#5240 WIDE OPEN: 7.3 yd separation at 9 yd depth. Pass window.,5240,19.6,25.1
-1750,58.39,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #5041 is closest to attack it.,,18.8,4.8
-1955,65.23,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"5636,5638,5640,5642,5661",,
-1955,65.23,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,5656,,
-1988,66.33,light_box,opportunity,offense,Light box (0 defenders). Favourable run look: give it to the back.,,,
-2014,67.2,snap,info,both,Snap detected. Post-snap reads running.,,,
-2014,67.2,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 24 yd downfield.,,-0.5,3.4
-2017,67.3,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 16 yd downfield. #5731 is closest to attack it.,,7.5,3.5
-2024,67.53,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield. #5705 is closest to attack it.,,20.5,28.9
-2025,67.57,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 4 yd downfield. #5731 is closest to attack it.,,19.5,19.0
-2032,67.8,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 18 yd downfield. #5824 is closest to attack it.,,5.5,11.3
-2038,68.0,open_receiver,opportunity,offense,#5731 open: 3.1 yd separation at 13 yd depth. Pass window.,5731,7.3,34.7
+1746,58.26,open_receiver,opportunity,offense,#5240 open: 3.9 yd separation at 10 yd depth. Pass window.,5240,24.5,27.1
+1746,58.26,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 19 yd downfield. #5240 is closest to attack it.,,2.8,18.4
+1747,58.29,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 3 yd downfield. #5041 is closest to attack it.,,18.8,5.2
+1749,58.36,int_window,warning,both,INT window: #5246 sitting in the throwing lane to #5041. Offense: don't force it. Defense: #5246 can jump this route.,"5246,5041",30.5,26.5
+1752,58.46,int_window,warning,both,INT window: #5246 sitting in the throwing lane to #5240. Offense: don't force it. Defense: #5246 can jump this route.,"5246,5240",25.9,26.2
+1752,58.46,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 14 yd downfield. #5240 is closest to attack it.,,7.8,18.1
+1955,65.23,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,5639,,
+1955,65.23,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"5640,5661",,
+1960,65.4,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,5640,,
+1983,66.17,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"5636,5639",,
+1998,66.67,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"5636,5640,5642",,
+2007,66.97,snap,info,both,Snap detected. Post-snap reads running.,,,
+2007,66.97,run_lane,opportunity,offense,"Run lane: 11.4 yd gap in the front, 3 yd right of the ball.",,15.8,25.6
+2007,66.97,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 15 yd downfield.,,0.8,32.6
+2018,67.33,run_lane,opportunity,offense,"Run lane: 4.0 yd gap in the front, 0 yd right of the ball.",,15.8,22.7
+2020,67.4,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 9 yd downfield.,,6.8,18.6
+2021,67.43,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 9 yd downfield.,,6.8,2.7
+2023,67.5,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 3 yd downfield.,,12.8,29.7
+2025,67.57,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield. #5731 is closest to attack it.,,12.8,21.2
+2031,67.77,open_receiver,opportunity,offense,#5731 open: 3.1 yd separation at 5 yd depth. Pass window.,5731,4.2,31.8
+2031,67.77,open_receiver,opportunity,offense,#5824 open: 3.1 yd separation at 5 yd depth. Pass window.,5824,2.8,18.8
+2031,67.77,int_window,warning,both,INT window: #5638 sitting in the throwing lane to #5824. Offense: don't force it. Defense: #5638 can jump this route.,"5638,5824",5.9,18.4
 2038,68.0,int_window,warning,both,INT window: #5642 sitting in the throwing lane to #5731. Offense: don't force it. Defense: #5642 can jump this route.,"5642,5731",14.4,34.4
-2038,68.0,open_receiver,opportunity,offense,#5807 WIDE OPEN: 14.1 yd separation at 3 yd depth. Pass window.,5807,32.0,31.2
-2038,68.0,open_receiver,opportunity,offense,#5824 WIDE OPEN: 10.0 yd separation at 14 yd depth. Pass window.,5824,4.8,20.8
 2039,68.03,int_window,warning,both,INT window: #5745 sitting in the throwing lane to #5824. Offense: don't force it. Defense: #5745 can jump this route.,"5745,5824",9.3,20.7
-2041,68.1,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 5 yd downfield. #5731 is closest to attack it.,,18.5,37.1
-2042,68.13,open_receiver,opportunity,offense,#5748 WIDE OPEN: 6.2 yd separation at 12 yd depth. Pass window.,5748,7.0,17.1
-2042,68.13,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 9 yd downfield. #5748 is closest to attack it.,,14.5,16.6
+2041,68.1,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 9 yd downfield. #5731 is closest to attack it.,,6.8,37.1
+2042,68.13,open_receiver,opportunity,offense,#5748 WIDE OPEN: 6.2 yd separation at 4 yd depth. Pass window.,5748,7.0,17.1
+2042,68.13,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #5748 is closest to attack it.,,12.8,16.6
+2043,68.17,run_lane,opportunity,offense,"Run lane: 11.8 yd gap in the front, 0 yd right of the ball.",,15.8,29.2
 2043,68.17,int_window,warning,both,INT window: #5814 sitting in the throwing lane to #5824. Offense: don't force it. Defense: #5814 can jump this route.,"5814,5824",16.4,24.9
-2045,68.23,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 15 yd downfield. #5731 is closest to attack it.,,8.5,24.6
+2043,68.17,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 16 yd downfield. #5731 is closest to attack it.,,-0.2,32.4
+2044,68.2,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 8 yd downfield. #5731 is closest to attack it.,,7.8,24.5
+2045,68.23,run_lane,opportunity,offense,"Run lane: 7.7 yd gap in the front, 5 yd left of the ball.",,15.8,19.4
 2046,68.27,int_window,warning,both,INT window: #5909 sitting in the throwing lane to #5824. Offense: don't force it. Defense: #5909 can jump this route.,"5909,5824",21.0,23.0
-2047,68.3,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 21 yd downfield. #5731 is closest to attack it.,,2.5,32.1
+2047,68.3,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 13 yd downfield. #5731 is closest to attack it.,,2.8,31.1
+2054,68.54,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 8 yd downfield. #5824 is closest to attack it.,,7.8,29.9
 2305,76.91,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"6576,6592",,
 2305,76.91,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,6575,,
 2307,76.98,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,6576,,
-2344,78.21,light_box,opportunity,offense,Light box (0 defenders). Favourable run look: give it to the back.,,,
-2353,78.51,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"6581,6633",,
+2353,78.51,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"6575,6633",,
+2357,78.65,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"6573,6582,6575",,
 2358,78.68,light_box,opportunity,offense,Light box (4 defenders). Favourable run look: give it to the back.,"6573,6582,6575,6638",,
-2372,79.15,snap,info,both,Snap detected. Post-snap reads running.,,,
-2372,79.15,run_lane,opportunity,offense,"Run lane: 12.5 yd gap in the front, 4 yd right of the ball.",,20.6,16.5
-2372,79.15,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 18 yd downfield.,,38.6,31.2
-2394,79.88,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 17 yd downfield. #6779 is closest to attack it.,,37.6,20.0
-2395,79.91,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #6779 is closest to attack it.,,23.6,17.0
-2400,80.08,open_receiver,opportunity,offense,#6780 open: 5.0 yd separation at 12 yd depth. Pass window.,6780,47.5,25.6
-2401,80.11,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #6779 is closest to attack it.,,23.6,8.8
+2368,79.01,snap,info,both,Snap detected. Post-snap reads running.,,,
+2368,79.01,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 19 yd downfield.,,37.6,31.3
+2383,79.51,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #6726 is closest to attack it.,,21.6,17.9
+2385,79.58,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 4 yd downfield.,,22.6,17.9
+2393,79.85,open_receiver,opportunity,offense,#6764 WIDE OPEN: 15.3 yd separation at 3 yd depth. Pass window.,6764,27.9,23.6
+2394,79.88,open_receiver,opportunity,offense,#6779 WIDE OPEN: 7.2 yd separation at 12 yd depth. Pass window.,6779,37.8,18.8
+2394,79.88,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #6779 is closest to attack it.,,21.6,8.0
+2395,79.91,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield. #6779 is closest to attack it.,,21.6,17.0
+2396,79.95,open_receiver,opportunity,offense,#6780 open: 3.0 yd separation at 11 yd depth. Pass window.,6780,47.0,29.8
+2400,80.08,open_receiver,opportunity,offense,#6785 WIDE OPEN: 6.4 yd separation at 3 yd depth. Pass window.,6785,26.0,24.0
+2401,80.11,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 5 yd downfield. #6779 is closest to attack it.,,23.6,8.8
 2404,80.21,int_window,warning,both,INT window: #6581 sitting in the throwing lane to #6779. Offense: don't force it. Defense: #6581 can jump this route.,"6581,6779",41.2,11.2
 2404,80.21,int_window,warning,both,INT window: #6816 sitting in the throwing lane to #6780. Offense: don't force it. Defense: #6816 can jump this route.,"6816,6780",36.0,24.2
-2405,80.25,open_receiver,opportunity,offense,#6785 WIDE OPEN: 13.5 yd separation at 3 yd depth. Pass window.,6785,34.3,-4.7
-2405,80.25,open_receiver,opportunity,offense,#6575 WIDE OPEN: 14.0 yd separation at 17 yd depth. Pass window.,6575,53.0,29.9
-2405,80.25,catch_window,opportunity,offense,Ball in the air to #6651: receiver wins the race to the catch point.,6651,10.8,24.2
-2406,80.28,open_receiver,opportunity,offense,#6779 WIDE OPEN: 15.2 yd separation at 14 yd depth. Pass window.,6779,42.8,9.6
-2407,80.31,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield. #6785 is closest to attack it.,,23.6,21.6
+2405,80.25,open_receiver,opportunity,offense,#6575 WIDE OPEN: 14.0 yd separation at 19 yd depth. Pass window.,6575,53.0,29.9
+2406,80.28,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 5 yd downfield. #6785 is closest to attack it.,,23.6,16.5
+2406,80.28,catch_window,opportunity,offense,Ball in the air to #6651: receiver wins the race to the catch point.,6651,10.8,24.2
 2411,80.45,int_window,warning,both,INT window: #6816 sitting in the throwing lane to #6785. Offense: don't force it. Defense: #6816 can jump this route.,"6816,6785",36.1,20.0
-2411,80.45,open_receiver,opportunity,offense,#6829 open: 4.5 yd separation at 15 yd depth. Pass window.,6829,39.0,16.6
-2412,80.48,catch_window,opportunity,offense,Ball in the air to #6683: receiver wins the race to the catch point.,6683,10.8,24.3
-2422,80.81,open_receiver,opportunity,offense,#6848 WIDE OPEN: 9.3 yd separation at 11 yd depth. Pass window.,6848,36.5,19.1
+2411,80.45,open_receiver,opportunity,offense,#6829 open: 4.5 yd separation at 17 yd depth. Pass window.,6829,39.0,16.6
+2422,80.81,open_receiver,opportunity,offense,#6848 WIDE OPEN: 9.3 yd separation at 13 yd depth. Pass window.,6848,36.5,19.1
+2424,80.88,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 3 yd downfield.,,21.6,28.6
+2424,80.88,catch_window,opportunity,offense,Ball in the air to #6683: receiver wins the race to the catch point.,6683,6.6,18.1
+2425,80.91,catch_window,opportunity,offense,Ball in the air to #6825: receiver wins the race to the catch point.,6825,6.5,18.1
 2430,81.08,int_window,warning,both,INT window: #6848 sitting in the throwing lane to #6785. Offense: don't force it. Defense: #6848 can jump this route.,"6848,6785",34.0,18.6
 2442,81.48,int_window,warning,both,INT window: #6894 sitting in the throwing lane to #6829. Offense: don't force it. Defense: #6894 can jump this route.,"6894,6829",31.7,6.9
-2443,81.51,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 13 yd downfield. #6785 is closest to attack it.,,33.6,26.5
+2443,81.51,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 15 yd downfield. #6785 is closest to attack it.,,33.6,26.5
+2445,81.58,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 7 yd downfield. #6785 is closest to attack it.,,25.6,17.8
 2451,81.78,int_window,warning,both,INT window: #6795 sitting in the throwing lane to #6785. Offense: don't force it. Defense: #6795 can jump this route.,"6795,6785",27.1,26.1
-2455,81.92,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 5 yd downfield. #6785 is closest to attack it.,,25.6,12.6
-2456,81.95,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 13 yd downfield.,,33.6,3.3
+2456,81.95,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 15 yd downfield.,,33.6,3.4
 2466,82.28,catch_window,opportunity,offense,Ball in the air to #6945: receiver wins the race to the catch point.,6945,23.3,22.7
-2467,82.32,catch_window,opportunity,offense,Ball in the air to #7028: receiver wins the race to the catch point.,7028,12.9,28.6
-2480,82.75,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield.,,23.6,18.5
-2587,86.32,open_receiver,opportunity,offense,#7264 WIDE OPEN: 9.3 yd separation at 3 yd depth. Pass window.,7264,24.7,31.7
-2587,86.32,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 4 yd downfield. #7264 is closest to attack it.,,24.6,19.2
+2479,82.72,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield.,,21.6,18.4
+2482,82.82,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield.,,21.6,33.0
+2531,84.45,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 10 yd downfield.,,28.6,26.0
+2533,84.52,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 22 yd downfield.,,40.6,26.7
 2712,90.49,coverage_shell,info,offense,"Cover-0 look: no deep safety. Blitz likely, man coverage. Offense: hot routes / quick slants; a win on the outside is a TD.",,,
 2712,90.49,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"7938,7941",,
 2716,90.62,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,7940,,
-2722,90.82,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"7938,7941,7944",,
-2745,91.59,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"7936,7940",,
+2721,90.79,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"7936,7940",,
+2724,90.89,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,7944,,
+2731,91.12,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"7938,7941,7944",,
 2755,91.93,snap,info,both,Snap detected. Post-snap reads running.,,,
 2755,91.93,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 10 yd downfield.,,30.0,7.2
 2766,92.29,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 13 yd downfield. #7993 is closest to attack it.,,33.0,7.0
 2775,92.59,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 15 yd downfield. #7993 is closest to attack it.,,35.0,10.8
+2777,92.66,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 16 yd downfield. #7993 is closest to attack it.,,36.0,14.4
 2779,92.73,open_receiver,opportunity,offense,#7982 open: 3.4 yd separation at 12 yd depth. Pass window.,7982,41.5,24.9
 2783,92.86,int_window,warning,both,INT window: #7936 sitting in the throwing lane to #7982. Offense: don't force it. Defense: #7936 can jump this route.,"7936,7982",40.9,30.2
-2789,93.06,open_receiver,opportunity,offense,#7940 WIDE OPEN: 6.1 yd separation at 7 yd depth. Pass window.,7940,25.2,18.9
-2789,93.06,open_receiver,opportunity,offense,#8053 WIDE OPEN: 6.3 yd separation at 6 yd depth. Pass window.,8053,30.2,3.3
-2789,93.06,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #7940 is closest to attack it.,,23.0,29.7
+2785,92.93,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 18 yd downfield. #7982 is closest to attack it.,,38.0,10.4
+2787,92.99,open_receiver,opportunity,offense,#7940 open: 3.4 yd separation at 7 yd depth. Pass window.,7940,25.6,19.3
+2787,92.99,open_receiver,opportunity,offense,#8053 open: 4.5 yd separation at 6 yd depth. Pass window.,8053,29.5,11.0
+2787,92.99,int_window,warning,both,INT window: #7944 sitting in the throwing lane to #8053. Offense: don't force it. Defense: #7944 can jump this route.,"7944,8053",23.3,11.9
+2787,92.99,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #7940 is closest to attack it.,,23.0,29.6
+2790,93.09,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 18 yd downfield. #7940 is closest to attack it.,,38.0,5.6
 2796,93.29,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 7 yd downfield. #7940 is closest to attack it.,,27.0,10.7
 2798,93.36,open_receiver,opportunity,offense,#8088 WIDE OPEN: 18.6 yd separation at 15 yd depth. Pass window.,8088,39.9,30.9
-2799,93.39,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 18 yd downfield. #7940 is closest to attack it.,,38.0,5.3
 2800,93.43,int_window,warning,both,INT window: #8092 sitting in the throwing lane to #7940. Offense: don't force it. Defense: #8092 can jump this route.,"8092,7940",24.3,18.3
 2801,93.46,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 5 yd downfield. #7940 is closest to attack it.,,25.0,26.1
 2806,93.63,int_window,warning,both,INT window: #8103 sitting in the throwing lane to #7940. Offense: don't force it. Defense: #8103 can jump this route.,"8103,7940",24.4,16.4
 2809,93.73,run_lane,opportunity,offense,"Run lane: 3.2 yd gap in the front, 7 yd right of the ball.",,20.0,13.5
 2815,93.93,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 9 yd downfield. #8088 is closest to attack it.,,29.0,9.9
+2871,95.8,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 13 yd downfield.,,33.0,23.9
+2874,95.9,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 10 yd downfield.,,30.0,23.4
+2895,96.6,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 16 yd downfield.,,36.0,27.7
 2962,98.83,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"8611,8616",,
 2962,98.83,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,8613,,
 2967,99.0,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"8613,8636",,
-3014,100.57,snap,info,both,Snap detected. Post-snap reads running.,,,
-3014,100.57,run_lane,opportunity,offense,"Run lane: 6.1 yd gap in the front, 2 yd left of the ball.",,19.5,15.3
-3014,100.57,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield.,,16.5,36.2
-3020,100.77,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 16 yd downfield. #8711 is closest to attack it.,,3.5,11.9
-3023,100.87,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 9 yd downfield. #8711 is closest to attack it.,,10.5,15.2
-3028,101.03,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.5,6.2
-3031,101.13,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #8711 is closest to attack it.,,16.5,17.3
-3032,101.17,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.5,17.5
-3035,101.27,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.5,7.6
-3043,101.53,open_receiver,opportunity,offense,#8620 open: 4.5 yd separation at 11 yd depth. Pass window.,8620,8.9,18.0
-3048,101.7,open_receiver,opportunity,offense,#8729 open: 4.8 yd separation at 3 yd depth. Pass window.,8729,13.4,15.7
-3048,101.7,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 6 yd downfield. #8729 is closest to attack it.,,13.5,25.2
-3234,107.91,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,5.5,11.1
-3240,108.11,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,5.5,28.9
-3300,110.11,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,5.5,28.8
-3333,111.21,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 14 yd downfield.,,5.5,10.4
+3001,100.13,snap,info,both,Snap detected. Post-snap reads running.,,,
+3001,100.13,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 15 yd downfield.,,4.3,8.7
+3006,100.3,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #8674 is closest to attack it.,,16.3,36.7
+3012,100.5,run_lane,opportunity,offense,"Run lane: 6.2 yd gap in the front, 0 yd right of the ball.",,19.3,15.9
+3024,100.9,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.3,5.4
+3025,100.93,open_receiver,opportunity,offense,#8711 open: 4.4 yd separation at 8 yd depth. Pass window.,8711,-2.4,24.8
+3025,100.93,open_receiver,opportunity,offense,#8620 open: 3.0 yd separation at 9 yd depth. Pass window.,8620,3.6,14.5
+3025,100.93,open_receiver,opportunity,offense,#8660 WIDE OPEN: 16.3 yd separation at 9 yd depth. Pass window.,8660,-4.7,38.0
+3027,101.0,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.3,14.9
+3028,101.03,int_window,warning,both,INT window: #8680 sitting in the throwing lane to #8711. Offense: don't force it. Defense: #8680 can jump this route.,"8680,8711",13.9,18.4
+3032,101.17,int_window,warning,both,INT window: #8616 sitting in the throwing lane to #8711. Offense: don't force it. Defense: #8616 can jump this route.,"8616,8711",0.6,23.5
+3032,101.17,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.3,17.5
+3035,101.27,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 4 yd downfield. #8711 is closest to attack it.,,15.3,24.6
+3042,101.5,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #8620 is closest to attack it.,,16.3,8.1
+3062,102.17,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 19 yd downfield. #8620 is closest to attack it.,,0.3,9.5
+3069,102.4,open_receiver,opportunity,offense,#8617 WIDE OPEN: 10.8 yd separation at 18 yd depth. Pass window.,8617,0.4,32.2
+3069,102.4,open_receiver,opportunity,offense,#8729 WIDE OPEN: 6.2 yd separation at 3 yd depth. Pass window.,8729,12.7,13.7
+3090,103.1,open_receiver,opportunity,offense,#8620 open: 4.1 yd separation at 8 yd depth. Pass window.,8620,10.3,24.3
+3104,103.57,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 5 yd downfield. #8729 is closest to attack it.,,14.3,14.7
+3133,104.54,catch_window,opportunity,offense,Ball in the air to #8966: receiver wins the race to the catch point.,8966,18.9,16.9
+3139,104.74,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 7 yd downfield. #8620 is closest to attack it.,,12.3,27.9
+3145,104.94,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 5 yd downfield. #8620 is closest to attack it.,,14.3,28.1
+3149,105.07,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 4 yd downfield. #8620 is closest to attack it.,,15.3,11.9
+3150,105.11,open_receiver,opportunity,offense,#8620 WIDE OPEN: 14.8 yd separation at 12 yd depth. Pass window.,8620,2.9,40.5
+3152,105.17,catch_window,opportunity,offense,Ball in the air to #8620: receiver wins the race to the catch point.,8620,7.2,40.1
+3234,107.91,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 13 yd downfield.,,6.3,11.1
+3240,108.11,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 13 yd downfield.,,6.3,28.9
+3300,110.11,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,5.3,28.8
+3333,111.21,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 14 yd downfield.,,5.3,10.4
 3338,111.38,open_receiver,opportunity,offense,#9409 WIDE OPEN: 6.4 yd separation at 4 yd depth. Pass window.,9409,12.2,27.9
 3338,111.38,int_window,warning,both,INT window: #9361 sitting in the throwing lane to #9409. Offense: don't force it. Defense: #9361 can jump this route.,"9361,9409",21.1,28.0
-3343,111.54,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 13 yd downfield.,,6.5,14.2
-3345,111.61,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 10 yd downfield.,,9.5,28.7
-3346,111.64,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 13 yd downfield.,,6.5,27.3
-3350,111.78,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 6 yd downfield.,,13.5,11.6
-3356,111.98,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 6 yd downfield.,,13.5,30.1
+3341,111.48,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 13 yd downfield.,,6.3,14.2
+3345,111.61,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 9 yd downfield.,,10.3,28.7
+3346,111.64,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 13 yd downfield.,,6.3,27.3
+3348,111.71,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 3 yd downfield.,,16.3,22.5
+3350,111.78,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 6 yd downfield.,,13.3,11.6
+3356,111.98,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 6 yd downfield.,,13.3,30.1
 3374,112.58,open_receiver,opportunity,offense,#9496 WIDE OPEN: 6.3 yd separation at 3 yd depth. Pass window.,9496,14.2,34.5
 3374,112.58,int_window,warning,both,INT window: #9491 sitting in the throwing lane to #9496. Offense: don't force it. Defense: #9491 can jump this route.,"9491,9496",21.5,25.2
 3377,112.68,int_window,warning,both,INT window: #9426 sitting in the throwing lane to #9496. Offense: don't force it. Defense: #9426 can jump this route.,"9426,9496",21.3,25.5
-3377,112.68,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 12 yd downfield. #9496 is closest to attack it.,,7.5,32.2
-3387,113.01,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 11 yd downfield. #9496 is closest to attack it.,,8.5,13.1
+3377,112.68,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 12 yd downfield. #9496 is closest to attack it.,,7.3,32.2
+3386,112.98,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 11 yd downfield. #9496 is closest to attack it.,,8.3,13.1
 3391,113.15,int_window,warning,both,INT window: #9356 sitting in the throwing lane to #9496. Offense: don't force it. Defense: #9356 can jump this route.,"9356,9496",9.9,23.2
 3392,113.18,int_window,warning,both,INT window: #9393 sitting in the throwing lane to #9496. Offense: don't force it. Defense: #9393 can jump this route.,"9393,9496",15.0,21.7
 3396,113.31,int_window,warning,both,INT window: #9474 sitting in the throwing lane to #9567. Offense: don't force it. Defense: #9474 can jump this route.,"9474,9567",18.5,17.2
-3396,113.31,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 11 yd downfield. #9567 is closest to attack it.,,8.5,12.2
+3396,113.31,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 11 yd downfield. #9567 is closest to attack it.,,8.3,12.2
+3403,113.55,open_receiver,opportunity,offense,#9575 open: 4.8 yd separation at 5 yd depth. Pass window.,9575,12.9,16.7
+3406,113.65,int_window,warning,both,INT window: #9573 sitting in the throwing lane to #9496. Offense: don't force it. Defense: #9573 can jump this route.,"9573,9496",12.2,21.8
 3407,113.68,int_window,warning,both,INT window: #9579 sitting in the throwing lane to #9496. Offense: don't force it. Defense: #9579 can jump this route.,"9579,9496",15.9,19.5
 3407,113.68,int_window,warning,both,INT window: #9579 sitting in the throwing lane to #9575. Offense: don't force it. Defense: #9579 can jump this route.,"9579,9575",15.9,19.5
-3507,117.02,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 7 yd downfield.,,12.5,31.9
-3510,117.12,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 8 yd downfield.,,11.5,33.4
-3643,121.55,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"10150,10152,10159",,
-3643,121.55,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,10156,,
-3674,122.59,light_box,opportunity,offense,Light box (0 defenders). Favourable run look: give it to the back.,,,
-3703,123.56,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"10150,10200",,
-3703,123.56,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,10148,,
-3719,124.09,snap,info,both,Snap detected. Post-snap reads running.,,,
-3719,124.09,run_lane,opportunity,offense,"Run lane: 12.6 yd gap in the front, 2 yd left of the ball.",,21.3,19.7
-3719,124.09,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 15 yd downfield.,,36.3,14.3
-3720,124.12,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 15 yd downfield.,,36.3,7.3
-3727,124.36,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 16 yd downfield.,,37.3,12.3
+3414,113.91,int_window,warning,both,INT window: #9573 sitting in the throwing lane to #9575. Offense: don't force it. Defense: #9573 can jump this route.,"9573,9575",16.1,17.8
+3415,113.95,open_receiver,opportunity,offense,#9567 open: 3.6 yd separation at 5 yd depth. Pass window.,9567,14.5,23.0
+3423,114.21,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 5 yd downfield.,,14.3,8.7
+3424,114.25,open_receiver,opportunity,offense,#9356 open: 3.2 yd separation at 6 yd depth. Pass window.,9356,17.3,20.4
+3424,114.25,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #9356 is closest to attack it.,,16.3,36.7
+3426,114.31,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 3 yd downfield. #9356 is closest to attack it.,,16.3,37.9
+3431,114.48,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 10 yd downfield. #9610 is closest to attack it.,,9.3,39.4
+3493,116.55,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield.,,16.3,29.3
+3504,116.92,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 5 yd downfield.,,14.3,24.5
+3508,117.05,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 7 yd downfield.,,12.3,33.0
+3509,117.08,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 7 yd downfield.,,12.3,32.2
+3512,117.18,open_receiver,opportunity,offense,#9956 open: 4.6 yd separation at 3 yd depth. Pass window.,9956,8.4,17.8
+3531,117.82,open_receiver,opportunity,offense,#10006 WIDE OPEN: 12.5 yd separation at 7 yd depth. Pass window.,10006,1.5,3.2
+3531,117.82,soft_spot,warning,defense,Coverage hole: 21 yd of empty space 19 yd downfield. #9956 is closest to attack it.,,0.3,31.9
+3643,121.55,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,10150,,
+3643,121.55,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"10144,10156",,
+3674,122.59,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,10144,,
+3687,123.02,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"10150,10152",,
+3703,123.56,coverage_shell,info,offense,Single-high shell (Cover 1/3). Attack the seams and the deep outside thirds; middle of field is closed.,10150,,
+3703,123.56,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"10148,10195",,
+3717,124.02,snap,info,both,Snap detected. Post-snap reads running.,,,
+3717,124.02,run_lane,opportunity,offense,"Run lane: 12.2 yd gap in the front, 1 yd left of the ball.",,21.6,19.4
+3717,124.02,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 14 yd downfield.,,35.6,7.2
+3718,124.06,run_lane,opportunity,offense,"Run lane: 12.5 yd gap in the front, 2 yd left of the ball.",,21.6,19.6
+3718,124.06,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 14 yd downfield.,,35.6,14.3
+3719,124.09,catch_window,opportunity,offense,Ball in the air to #10149: receiver wins the race to the catch point.,10149,26.3,23.8
+3726,124.32,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 16 yd downfield.,,37.6,7.4
+3727,124.36,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 16 yd downfield.,,37.6,12.3
 3729,124.42,catch_window,opportunity,offense,Ball in the air to #10247: receiver wins the race to the catch point.,10247,18.5,24.3
-3730,124.46,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 17 yd downfield.,,38.3,11.9
-3738,124.72,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 19 yd downfield. #10286 is closest to attack it.,,40.3,13.0
-3741,124.82,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 3 yd downfield. #10286 is closest to attack it.,,24.3,17.7
-3743,124.89,open_receiver,opportunity,offense,#10148 WIDE OPEN: 7.6 yd separation at 4 yd depth. Pass window.,10148,33.4,30.2
-3743,124.89,open_receiver,opportunity,offense,#10286 WIDE OPEN: 6.0 yd separation at 7 yd depth. Pass window.,10286,39.6,10.2
-3743,124.89,int_window,warning,both,INT window: #10159 sitting in the throwing lane to #10286. Offense: don't force it. Defense: #10159 can jump this route.,"10159,10286",31.4,13.1
+3738,124.72,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 19 yd downfield. #10286 is closest to attack it.,,40.6,13.0
+3741,124.82,open_receiver,opportunity,offense,#10148 WIDE OPEN: 6.1 yd separation at 3 yd depth. Pass window.,10148,33.5,29.3
+3741,124.82,open_receiver,opportunity,offense,#10286 open: 4.9 yd separation at 5 yd depth. Pass window.,10286,38.9,10.4
+3741,124.82,int_window,warning,both,INT window: #10159 sitting in the throwing lane to #10286. Offense: don't force it. Defense: #10159 can jump this route.,"10159,10286",29.9,12.1
+3741,124.82,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 3 yd downfield. #10286 is closest to attack it.,,24.6,17.7
 3744,124.92,int_window,warning,both,INT window: #10316 sitting in the throwing lane to #10148. Offense: don't force it. Defense: #10316 can jump this route.,"10316,10148",27.8,27.6
-3744,124.92,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 9 yd downfield. #10148 is closest to attack it.,,30.3,14.7
-3747,125.02,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 3 yd downfield. #10148 is closest to attack it.,,24.3,11.6
-3751,125.16,open_receiver,opportunity,offense,#10247 WIDE OPEN: 10.0 yd separation at 4 yd depth. Pass window.,10247,29.9,18.5
+3744,124.92,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 9 yd downfield. #10148 is closest to attack it.,,30.6,14.7
+3746,124.99,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 3 yd downfield. #10148 is closest to attack it.,,24.6,7.0
+3747,125.02,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 3 yd downfield. #10148 is closest to attack it.,,24.6,11.6
+3750,125.12,open_receiver,opportunity,offense,#10247 WIDE OPEN: 9.6 yd separation at 3 yd depth. Pass window.,10247,30.6,19.4
 3752,125.19,open_receiver,opportunity,offense,#10356 open: 4.9 yd separation at 12 yd depth. Pass window.,10356,45.2,15.5
-3753,125.23,open_receiver,opportunity,offense,#10359 WIDE OPEN: 11.3 yd separation at 6 yd depth. Pass window.,10359,32.1,24.2
+3753,125.23,open_receiver,opportunity,offense,#10359 WIDE OPEN: 11.3 yd separation at 5 yd depth. Pass window.,10359,32.1,24.2
+3756,125.33,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #10247 is closest to attack it.,,24.6,15.6
 3759,125.43,int_window,warning,both,INT window: #10159 sitting in the throwing lane to #10356. Offense: don't force it. Defense: #10159 can jump this route.,"10159,10356",40.6,11.5
-3759,125.43,open_receiver,opportunity,offense,#10192 WIDE OPEN: 11.0 yd separation at 3 yd depth. Pass window.,10192,28.6,13.6
 3759,125.43,open_receiver,opportunity,offense,#10385 WIDE OPEN: 10.6 yd separation at 7 yd depth. Pass window.,10385,32.0,20.7
-3762,125.53,open_receiver,opportunity,offense,#10400 WIDE OPEN: 6.1 yd separation at 8 yd depth. Pass window.,10400,33.8,9.2
+3762,125.53,open_receiver,opportunity,offense,#10192 WIDE OPEN: 11.7 yd separation at 3 yd depth. Pass window.,10192,26.9,12.8
+3762,125.53,open_receiver,opportunity,offense,#10400 WIDE OPEN: 6.1 yd separation at 7 yd depth. Pass window.,10400,33.8,9.2
 3766,125.66,int_window,warning,both,INT window: #10408 sitting in the throwing lane to #10247. Offense: don't force it. Defense: #10408 can jump this route.,"10408,10247",27.5,19.6
-3766,125.66,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 3 yd downfield. #10192 is closest to attack it.,,24.3,15.3
 3768,125.73,int_window,warning,both,INT window: #10436 sitting in the throwing lane to #10148. Offense: don't force it. Defense: #10436 can jump this route.,"10436,10148",35.9,27.0
 3768,125.73,open_receiver,opportunity,offense,#10408 WIDE OPEN: 8.1 yd separation at 6 yd depth. Pass window.,10408,26.2,20.5
-3768,125.73,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #10408 is closest to attack it.,,24.3,28.9
-3774,125.93,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 17 yd downfield. #10400 is closest to attack it.,,38.3,4.3
-3784,126.26,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 7 yd downfield. #10400 is closest to attack it.,,28.3,11.7
-3785,126.29,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 7 yd downfield. #10148 is closest to attack it.,,28.3,30.5
-3786,126.33,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 12 yd downfield. #10400 is closest to attack it.,,33.3,6.3
-3792,126.53,run_lane,opportunity,offense,"Run lane: 13.7 yd gap in the front, 3 yd left of the ball.",,21.3,14.7
-3795,126.63,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 6 yd downfield. #10148 is closest to attack it.,,27.3,32.6
+3768,125.73,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #10408 is closest to attack it.,,24.6,28.9
+3785,126.29,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 7 yd downfield. #10148 is closest to attack it.,,28.6,30.5
+3786,126.33,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 12 yd downfield. #10400 is closest to attack it.,,33.6,6.3
+3791,126.49,run_lane,opportunity,offense,"Run lane: 13.7 yd gap in the front, 3 yd left of the ball.",,21.6,14.8
+3795,126.63,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 5 yd downfield. #10148 is closest to attack it.,,26.6,32.6
 3795,126.63,catch_window,opportunity,offense,Ball in the air to #10148: receiver wins the race to the catch point.,10148,27.2,30.8
 3800,126.79,catch_window,opportunity,offense,Ball in the air to #10400: receiver wins the race to the catch point.,10400,33.6,20.0
-3803,126.89,open_receiver,opportunity,offense,#10148 WIDE OPEN: 8.5 yd separation at 16 yd depth. Pass window.,10148,41.9,39.9
+3801,126.83,open_receiver,opportunity,offense,#10148 WIDE OPEN: 9.9 yd separation at 16 yd depth. Pass window.,10148,42.2,42.2
 3805,126.96,int_window,warning,both,INT window: #10159 sitting in the throwing lane to #10400. Offense: don't force it. Defense: #10159 can jump this route.,"10159,10400",38.4,18.3
 3805,126.96,catch_window,opportunity,offense,Ball in the air to #10192: receiver wins the race to the catch point.,10192,21.7,14.8
-3814,127.26,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield. #10400 is closest to attack it.,,24.3,21.1
-3832,127.86,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 5 yd downfield. #10148 is closest to attack it.,,26.3,7.0
+3808,127.06,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 19 yd downfield. #10400 is closest to attack it.,,40.6,5.3
+3814,127.26,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield. #10400 is closest to attack it.,,24.6,21.1
+3820,127.46,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 9 yd downfield. #10400 is closest to attack it.,,30.6,6.4
+3828,127.73,open_receiver,opportunity,offense,#10400 WIDE OPEN: 8.2 yd separation at 5 yd depth. Pass window.,10400,15.8,28.0
+3828,127.73,int_window,warning,both,INT window: #10429 sitting in the throwing lane to #10400. Offense: don't force it. Defense: #10429 can jump this route.,"10429,10400",9.9,22.1
+3832,127.86,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 5 yd downfield. #10148 is closest to attack it.,,26.6,7.0
 3833,127.89,open_receiver,opportunity,offense,#10852 WIDE OPEN: 16.8 yd separation at 17 yd depth. Pass window.,10852,25.5,26.8
 3835,127.96,open_receiver,opportunity,offense,#10880 WIDE OPEN: 15.9 yd separation at 5 yd depth. Pass window.,10880,18.5,38.3
-3838,128.06,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 10 yd downfield. #10852 is closest to attack it.,,31.3,7.2
+3845,128.29,soft_spot,warning,defense,Coverage hole: 18 yd of empty space 17 yd downfield. #10852 is closest to attack it.,,38.6,8.2
+3846,128.33,open_receiver,opportunity,offense,#11005 WIDE OPEN: 8.0 yd separation at 9 yd depth. Pass window.,11005,17.9,22.3
+3851,128.5,soft_spot,warning,defense,Coverage hole: 27 yd of empty space 16 yd downfield. #10852 is closest to attack it.,,37.6,0.4
 4068,135.74,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"11388,11389,11392,11393",,
-4068,135.74,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,11387,,
-4089,136.44,light_box,opportunity,offense,Light box (0 defenders). Favourable run look: give it to the back.,,,
-4098,136.74,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"11458,11461,11462",,
-4108,137.07,snap,info,both,Snap detected. Post-snap reads running.,,,
-4108,137.07,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 13 yd downfield.,,10.6,41.8
-4110,137.14,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 13 yd downfield.,,10.6,30.8
-4113,137.24,run_lane,opportunity,offense,"Run lane: 5.2 yd gap in the front, 4 yd left of the ball.",,23.6,19.8
-4117,137.37,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield.,,20.6,11.4
-4127,137.7,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #11517 is closest to attack it.,,20.6,31.4
+4068,135.74,light_box,opportunity,offense,Light box (0 defenders). Favourable run look: give it to the back.,,,
+4069,135.77,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,11387,,
+4096,136.67,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"11458,11460",,
+4098,136.74,light_box,opportunity,offense,Light box (4 defenders). Favourable run look: give it to the back.,"11458,11460,11461,11462",,
+4106,137.0,snap,info,both,Snap detected. Post-snap reads running.,,,
+4106,137.0,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 12 yd downfield.,,11.7,34.2
+4108,137.07,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 13 yd downfield.,,10.7,30.8
+4113,137.24,run_lane,opportunity,offense,"Run lane: 5.2 yd gap in the front, 4 yd left of the ball.",,23.7,19.8
+4117,137.37,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 3 yd downfield.,,20.7,14.6
+4127,137.7,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #11517 is closest to attack it.,,20.7,31.8
+4129,137.77,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #11520 is closest to attack it.,,20.7,33.0
+4130,137.8,open_receiver,opportunity,offense,#11520 open: 4.1 yd separation at 10 yd depth. Pass window.,11520,3.4,30.3
+4130,137.8,int_window,warning,both,INT window: #11390 sitting in the throwing lane to #11520. Offense: don't force it. Defense: #11390 can jump this route.,"11390,11520",8.4,29.2
+4130,137.8,open_receiver,opportunity,offense,#11524 WIDE OPEN: 8.6 yd separation at 7 yd depth. Pass window.,11524,3.8,38.0
+4132,137.87,int_window,warning,both,INT window: #11527 sitting in the throwing lane to #11520. Offense: don't force it. Defense: #11527 can jump this route.,"11527,11520",4.3,26.9
 4136,138.0,open_receiver,opportunity,offense,#11517 open: 3.4 yd separation at 4 yd depth. Pass window.,11517,17.8,20.0
-4136,138.0,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #11517 is closest to attack it.,,20.6,40.3
+4136,138.0,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #11517 is closest to attack it.,,20.7,41.1
 4139,138.1,open_receiver,opportunity,offense,#11539 WIDE OPEN: 8.6 yd separation at 12 yd depth. Pass window.,11539,0.6,43.5
 4140,138.14,open_receiver,opportunity,offense,#11458 open: 3.8 yd separation at 6 yd depth. Pass window.,11458,12.6,22.4
-4143,138.24,open_receiver,opportunity,offense,#11553 WIDE OPEN: 7.2 yd separation at 15 yd depth. Pass window.,11553,-7.1,40.7
+4143,138.24,open_receiver,opportunity,offense,#11553 WIDE OPEN: 7.2 yd separation at 16 yd depth. Pass window.,11553,-7.1,40.7
 4143,138.24,int_window,warning,both,INT window: #11390 sitting in the throwing lane to #11553. Offense: don't force it. Defense: #11390 can jump this route.,"11390,11553",3.0,35.3
 4147,138.37,open_receiver,opportunity,offense,#11565 WIDE OPEN: 7.9 yd separation at 20 yd depth. Pass window.,11565,-10.5,20.4
 4147,138.37,int_window,warning,both,INT window: #11393 sitting in the throwing lane to #11565. Offense: don't force it. Defense: #11393 can jump this route.,"11393,11565",1.3,18.3
 4149,138.44,open_receiver,opportunity,offense,#11558 WIDE OPEN: 7.9 yd separation at 8 yd depth. Pass window.,11558,15.4,25.2
 4149,138.44,int_window,warning,both,INT window: #11461 sitting in the throwing lane to #11558. Offense: don't force it. Defense: #11461 can jump this route.,"11461,11558",24.6,22.7
-4164,138.94,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 3 yd downfield. #11517 is closest to attack it.,,20.6,35.6
-4164,138.94,catch_window,opportunity,offense,Ball in the air to #11458: receiver wins the race to the catch point.,11458,6.4,23.6
-4651,155.19,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"13468,13469,13521",,
-4651,155.19,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"13460,13471",,
+4155,138.64,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 3 yd downfield. #11517 is closest to attack it.,,20.7,23.9
+4156,138.67,open_receiver,opportunity,offense,#11585 WIDE OPEN: 15.9 yd separation at 9 yd depth. Pass window.,11585,19.2,28.5
+4163,138.91,open_receiver,opportunity,offense,#11600 WIDE OPEN: 18.9 yd separation at 5 yd depth. Pass window.,11600,22.0,22.4
+4166,139.01,catch_window,opportunity,offense,Ball in the air to #11458: receiver wins the race to the catch point.,11458,6.9,23.6
+4195,139.97,open_receiver,opportunity,offense,#11747 WIDE OPEN: 8.7 yd separation at 15 yd depth. Pass window.,11747,20.0,4.9
+4361,145.51,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 22 yd downfield.,,1.7,20.9
+4648,155.09,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"13463,13464,13466",,
+4648,155.09,light_box,opportunity,offense,Light box (4 defenders). Favourable run look: give it to the back.,"13459,13461,13462,13490",,
+4651,155.19,light_box,opportunity,offense,Light box (3 defenders). Favourable run look: give it to the back.,"13461,13462,13490",,
+4668,155.76,light_box,opportunity,offense,Light box (2 defenders). Favourable run look: give it to the back.,"13462,13490",,
+4708,157.09,coverage_shell,info,offense,Two-high shell (Cover 2/4). Middle of the field is open; run lanes and the sideline hole between corner and safety (15-20 yd).,"13461,13463,13465,13466,13464",,
+4716,157.36,light_box,opportunity,offense,Light box (1 defenders). Favourable run look: give it to the back.,13462,,
 4743,158.26,snap,info,both,Snap detected. Post-snap reads running.,,,
-4743,158.26,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 3 yd downfield.,,12.2,26.8
-4749,158.46,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 16 yd downfield.,,-0.8,20.6
-4753,158.59,soft_spot,warning,defense,Coverage hole: 6 yd of empty space 10 yd downfield.,,5.2,20.5
-4767,159.06,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 8 yd downfield.,,7.2,23.1
-4772,159.23,run_lane,opportunity,offense,"Run lane: 9.9 yd gap in the front, 4 yd right of the ball.",,15.2,25.8
-4777,159.39,run_lane,opportunity,offense,"Run lane: 7.8 yd gap in the front, 4 yd left of the ball.",,15.2,17.7
-4777,159.39,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 11 yd downfield.,,4.2,27.7
-4782,159.56,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 14 yd downfield.,,1.2,29.5
-4786,159.69,open_receiver,opportunity,offense,#13471 open: 3.4 yd separation at 3 yd depth. Pass window.,13471,3.4,21.1
-4794,159.96,int_window,warning,both,INT window: #13824 sitting in the throwing lane to #13471. Offense: don't force it. Defense: #13824 can jump this route.,"13824,13471",9.5,23.5
-4797,160.06,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 10 yd downfield. #13471 is closest to attack it.,,5.2,33.1
-4799,160.13,open_receiver,opportunity,offense,#13848 open: 4.8 yd separation at 9 yd depth. Pass window.,13848,-3.9,22.0
-4801,160.19,int_window,warning,both,INT window: #13824 sitting in the throwing lane to #13848. Offense: don't force it. Defense: #13824 can jump this route.,"13824,13848",4.2,25.9
-4801,160.19,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 13 yd downfield. #13848 is closest to attack it.,,2.2,36.6
-4805,160.33,run_lane,opportunity,offense,"Run lane: 11.8 yd gap in the front, 4 yd right of the ball.",,15.2,29.6
-4806,160.36,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 10 yd downfield. #13848 is closest to attack it.,,5.2,13.8
-4807,160.39,int_window,warning,both,INT window: #13890 sitting in the throwing lane to #13848. Offense: don't force it. Defense: #13890 can jump this route.,"13890,13848",7.8,22.2
-4948,165.1,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 3 yd downfield.,,12.2,1.3
-4949,165.13,open_receiver,opportunity,offense,#14179 WIDE OPEN: 21.6 yd separation at 12 yd depth. Pass window.,14179,2.3,12.8
-4950,165.16,open_receiver,opportunity,offense,#14175 WIDE OPEN: 15.1 yd separation at 4 yd depth. Pass window.,14175,9.9,10.8
-4956,165.37,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #14179 is closest to attack it.,,12.2,26.7
-4967,165.73,open_receiver,opportunity,offense,#14178 WIDE OPEN: 20.6 yd separation at 12 yd depth. Pass window.,14178,3.6,21.9
-4983,166.27,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #14179 is closest to attack it.,,12.2,12.6
-4986,166.37,open_receiver,opportunity,offense,#14176 WIDE OPEN: 20.1 yd separation at 8 yd depth. Pass window.,14176,5.9,27.0
-4988,166.43,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 3 yd downfield. #14175 is closest to attack it.,,12.2,18.6
-4993,166.6,open_receiver,opportunity,offense,#14308 WIDE OPEN: 16.6 yd separation at 4 yd depth. Pass window.,14308,7.8,3.0
-5001,166.87,open_receiver,opportunity,offense,#14335 WIDE OPEN: 17.1 yd separation at 11 yd depth. Pass window.,14335,-4.7,29.5
-5005,167.0,int_window,warning,both,INT window: #14201 sitting in the throwing lane to #14178. Offense: don't force it. Defense: #14201 can jump this route.,"14201,14178",9.6,24.1
-5008,167.1,open_receiver,opportunity,offense,#14213 WIDE OPEN: 10.8 yd separation at 3 yd depth. Pass window.,14213,10.3,6.5
-5009,167.13,int_window,warning,both,INT window: #14185 sitting in the throwing lane to #14213. Offense: don't force it. Defense: #14185 can jump this route.,"14185,14213",14.5,15.2
-5020,167.5,int_window,warning,both,INT window: #14174 sitting in the throwing lane to #14213. Offense: don't force it. Defense: #14174 can jump this route.,"14174,14213",13.9,21.4
-5020,167.5,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 3 yd downfield. #14213 is closest to attack it.,,12.2,2.4
-5025,167.67,open_receiver,opportunity,offense,#14411 WIDE OPEN: 14.6 yd separation at 15 yd depth. Pass window.,14411,0.5,13.8
-5025,167.67,open_receiver,opportunity,offense,#14385 WIDE OPEN: 7.5 yd separation at 15 yd depth. Pass window.,14385,0.5,23.7
-5025,167.67,int_window,warning,both,INT window: #14183 sitting in the throwing lane to #14178. Offense: don't force it. Defense: #14183 can jump this route.,"14183,14178",16.2,21.9
-5027,167.73,int_window,warning,both,INT window: #14183 sitting in the throwing lane to #14213. Offense: don't force it. Defense: #14183 can jump this route.,"14183,14213",16.1,21.7
-5028,167.77,int_window,warning,both,INT window: #14403 sitting in the throwing lane to #14385. Offense: don't force it. Defense: #14403 can jump this route.,"14403,14385",9.9,20.6
-5029,167.8,int_window,warning,both,INT window: #14458 sitting in the throwing lane to #14385. Offense: don't force it. Defense: #14458 can jump this route.,"14458,14385",10.2,23.3
-5029,167.8,open_receiver,opportunity,offense,#14175 WIDE OPEN: 14.0 yd separation at 14 yd depth. Pass window.,14175,-4.0,13.7
-5030,167.83,open_receiver,opportunity,offense,#14178 open: 3.0 yd separation at 7 yd depth. Pass window.,14178,12.8,22.5
-5030,167.83,int_window,warning,both,INT window: #14470 sitting in the throwing lane to #14175. Offense: don't force it. Defense: #14470 can jump this route.,"14470,14175",9.1,18.8
-5032,167.9,int_window,warning,both,INT window: #14470 sitting in the throwing lane to #14411. Offense: don't force it. Defense: #14470 can jump this route.,"14470,14411",12.0,20.8
-5032,167.9,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 8 yd downfield. #14178 is closest to attack it.,,7.2,21.7
-5033,167.93,soft_spot,warning,defense,Coverage hole: 5 yd of empty space 8 yd downfield. #14178 is closest to attack it.,,7.2,22.7
-5038,168.1,int_window,warning,both,INT window: #14403 sitting in the throwing lane to #14178. Offense: don't force it. Defense: #14403 can jump this route.,"14403,14178",20.0,26.3
-5041,168.2,int_window,warning,both,INT window: #14491 sitting in the throwing lane to #14411. Offense: don't force it. Defense: #14491 can jump this route.,"14491,14411",21.6,22.0
-5044,168.3,int_window,warning,both,INT window: #14555 sitting in the throwing lane to #14411. Offense: don't force it. Defense: #14555 can jump this route.,"14555,14411",21.4,21.3
-5045,168.33,int_window,warning,both,INT window: #14510 sitting in the throwing lane to #14411. Offense: don't force it. Defense: #14510 can jump this route.,"14510,14411",23.2,23.8
-5046,168.37,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 9 yd downfield. #14385 is closest to attack it.,,6.2,28.1
-5047,168.4,int_window,warning,both,INT window: #14178 sitting in the throwing lane to #14385. Offense: don't force it. Defense: #14178 can jump this route.,"14178,14385",23.9,27.9
-5051,168.54,open_receiver,opportunity,offense,#14604 WIDE OPEN: 13.2 yd separation at 7 yd depth. Pass window.,14604,12.9,4.5
-5054,168.64,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 7 yd downfield. #14385 is closest to attack it.,,8.2,29.4
-5055,168.67,int_window,warning,both,INT window: #14470 sitting in the throwing lane to #14385. Offense: don't force it. Defense: #14470 can jump this route.,"14470,14385",24.2,22.9
-5056,168.7,int_window,warning,both,INT window: #14213 sitting in the throwing lane to #14411. Offense: don't force it. Defense: #14213 can jump this route.,"14213,14411",15.0,19.8
-5056,168.7,open_receiver,opportunity,offense,#14566 WIDE OPEN: 17.4 yd separation at 9 yd depth. Pass window.,14566,6.3,1.5
-5059,168.8,open_receiver,opportunity,offense,#14622 WIDE OPEN: 23.4 yd separation at 10 yd depth. Pass window.,14622,4.2,2.5
-5060,168.84,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 3 yd downfield. #14385 is closest to attack it.,,12.2,27.2
-5137,171.4,soft_spot,warning,defense,Coverage hole: 19 yd of empty space 6 yd downfield.,,9.2,29.1
-5138,171.44,open_receiver,opportunity,offense,#15014 WIDE OPEN: 11.0 yd separation at 10 yd depth. Pass window.,15014,5.5,16.6
-5140,171.5,soft_spot,warning,defense,Coverage hole: 22 yd of empty space 14 yd downfield.,,1.2,29.1
-5160,172.17,catch_window,opportunity,offense,Ball in the air to #15012: receiver wins the race to the catch point.,15012,7.8,27.7
-5162,172.24,soft_spot,warning,defense,Coverage hole: 22 yd of empty space 10 yd downfield.,,5.2,28.3
-5166,172.37,open_receiver,opportunity,offense,#15008 WIDE OPEN: 19.1 yd separation at 6 yd depth. Pass window.,15008,7.9,32.6
-5167,172.41,soft_spot,warning,defense,Coverage hole: 18 yd of empty space 6 yd downfield. #15008 is closest to attack it.,,9.2,24.4
-5184,172.97,open_receiver,opportunity,offense,#15140 WIDE OPEN: 13.0 yd separation at 4 yd depth. Pass window.,15140,9.5,27.5
-5184,172.97,soft_spot,warning,defense,Coverage hole: 18 yd of empty space 3 yd downfield. #15140 is closest to attack it.,,12.2,13.4
-5185,173.01,soft_spot,warning,defense,Coverage hole: 18 yd of empty space 8 yd downfield. #15140 is closest to attack it.,,7.2,25.2
-5196,173.37,open_receiver,opportunity,offense,#15012 WIDE OPEN: 5.3 yd separation at 4 yd depth. Pass window.,15012,9.1,22.7
-5196,173.37,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 6 yd downfield. #15140 is closest to attack it.,,9.2,19.2
-5198,173.44,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 10 yd downfield. #15140 is closest to attack it.,,5.2,21.1
-5199,173.47,open_receiver,opportunity,offense,#15085 WIDE OPEN: 5.4 yd separation at 5 yd depth. Pass window.,15085,8.7,11.9
-5204,173.64,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 13 yd downfield. #15008 is closest to attack it.,,2.2,29.6
-5205,173.67,soft_spot,warning,defense,Coverage hole: 17 yd of empty space 13 yd downfield. #15008 is closest to attack it.,,2.2,34.6
-5206,173.71,int_window,warning,both,INT window: #15301 sitting in the throwing lane to #15008. Offense: don't force it. Defense: #15301 can jump this route.,"15301,15008",15.5,32.2
-5209,173.81,int_window,warning,both,INT window: #15301 sitting in the throwing lane to #15012. Offense: don't force it. Defense: #15301 can jump this route.,"15301,15012",12.7,23.6
-5210,173.84,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 14 yd downfield. #15012 is closest to attack it.,,1.2,27.2
-5214,173.97,open_receiver,opportunity,offense,#15471 WIDE OPEN: 15.8 yd separation at 5 yd depth. Pass window.,15471,6.5,24.9
-5217,174.07,int_window,warning,both,INT window: #15020 sitting in the throwing lane to #15085. Offense: don't force it. Defense: #15020 can jump this route.,"15020,15085",0.5,4.1
-5217,174.07,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 13 yd downfield. #15471 is closest to attack it.,,2.2,22.4
-5218,174.11,int_window,warning,both,INT window: #15512 sitting in the throwing lane to #15008. Offense: don't force it. Defense: #15512 can jump this route.,"15512,15008",0.9,29.6
-5218,174.11,int_window,warning,both,INT window: #15512 sitting in the throwing lane to #15012. Offense: don't force it. Defense: #15512 can jump this route.,"15512,15012",0.9,29.6
-5218,174.11,int_window,warning,both,INT window: #15513 sitting in the throwing lane to #15471. Offense: don't force it. Defense: #15513 can jump this route.,"15513,15471",13.4,22.7
-5219,174.14,int_window,warning,both,INT window: #15513 sitting in the throwing lane to #15012. Offense: don't force it. Defense: #15513 can jump this route.,"15513,15012",9.8,20.8
-5229,174.47,int_window,warning,both,INT window: #15015 sitting in the throwing lane to #15012. Offense: don't force it. Defense: #15015 can jump this route.,"15015,15012",2.6,22.7
-5231,174.54,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 10 yd downfield. #15012 is closest to attack it.,,5.2,17.5
-5237,174.74,open_receiver,opportunity,offense,#15018 WIDE OPEN: 10.6 yd separation at 4 yd depth. Pass window.,15018,3.4,30.4
-5237,174.74,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 14 yd downfield. #15012 is closest to attack it.,,1.2,11.2
-5238,174.77,int_window,warning,both,INT window: #15505 sitting in the throwing lane to #15018. Offense: don't force it. Defense: #15505 can jump this route.,"15505,15018",10.7,22.1
+4743,158.26,run_lane,opportunity,offense,"Run lane: 3.7 yd gap in the front, 0 yd left of the ball.",,15.0,21.4
+4743,158.26,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 18 yd downfield.,,33.0,30.6
+4744,158.29,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 23 yd downfield.,,38.0,30.6
+4747,158.39,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 3 yd downfield.,,18.0,3.8
+4749,158.46,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield.,,18.0,11.5
+4750,158.49,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 19 yd downfield.,,34.0,25.4
+4753,158.59,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 19 yd downfield.,,34.0,2.4
+4762,158.89,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 8 yd downfield. #13639 is closest to attack it.,,23.0,11.1
+4767,159.06,int_window,warning,both,INT window: #13465 sitting in the throwing lane to #13639. Offense: don't force it. Defense: #13465 can jump this route.,"13465,13639",21.2,20.6
+4767,159.06,open_receiver,opportunity,offense,#13739 open: 3.1 yd separation at 12 yd depth. Pass window.,13739,33.8,13.1
+4769,159.13,open_receiver,opportunity,offense,#13639 open: 3.1 yd separation at 5 yd depth. Pass window.,13639,21.3,22.0
+4771,159.19,open_receiver,opportunity,offense,#13757 open: 3.6 yd separation at 7 yd depth. Pass window.,13757,26.2,18.9
+4774,159.29,int_window,warning,both,INT window: #13735 sitting in the throwing lane to #13739. Offense: don't force it. Defense: #13735 can jump this route.,"13735,13739",22.5,15.5
+4776,159.36,int_window,warning,both,INT window: #13461 sitting in the throwing lane to #13757. Offense: don't force it. Defense: #13461 can jump this route.,"13461,13757",24.0,19.1
+4776,159.36,int_window,warning,both,INT window: #13461 sitting in the throwing lane to #13697. Offense: don't force it. Defense: #13461 can jump this route.,"13461,13697",24.0,19.1
+4778,159.43,int_window,warning,both,INT window: #13462 sitting in the throwing lane to #13757. Offense: don't force it. Defense: #13462 can jump this route.,"13462,13757",21.5,21.7
+4779,159.46,int_window,warning,both,INT window: #13639 sitting in the throwing lane to #13757. Offense: don't force it. Defense: #13639 can jump this route.,"13639,13757",21.3,23.4
+4779,159.46,int_window,warning,both,INT window: #13461 sitting in the throwing lane to #13739. Offense: don't force it. Defense: #13461 can jump this route.,"13461,13739",23.2,18.0
+4782,159.56,int_window,warning,both,INT window: #13466 sitting in the throwing lane to #13739. Offense: don't force it. Defense: #13466 can jump this route.,"13466,13739",32.3,13.0
+4793,159.93,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 5 yd downfield. #13739 is closest to attack it.,,20.0,12.5
+4797,160.06,open_receiver,opportunity,offense,#13784 open: 4.4 yd separation at 3 yd depth. Pass window.,13784,20.0,40.0
+4797,160.06,open_receiver,opportunity,offense,#13835 WIDE OPEN: 6.9 yd separation at 5 yd depth. Pass window.,13835,13.3,18.8
+4801,160.19,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 22 yd downfield. #13739 is closest to attack it.,,37.0,37.1
+4802,160.23,run_lane,opportunity,offense,"Run lane: 3.4 yd gap in the front, 1 yd left of the ball.",,15.0,24.4
+4802,160.23,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 24 yd downfield. #13739 is closest to attack it.,,39.0,37.4
+4811,160.53,run_lane,opportunity,offense,"Run lane: 4.9 yd gap in the front, 3 yd left of the ball.",,15.0,26.3
+4816,160.69,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #13739 is closest to attack it.,,18.0,11.9
+4948,165.1,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 13 yd downfield.,,28.0,0.5
+4949,165.13,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 13 yd downfield.,,28.0,8.3
+4953,165.27,open_receiver,opportunity,offense,#14208 WIDE OPEN: 8.8 yd separation at 10 yd depth. Pass window.,14208,25.4,13.7
+4962,165.57,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 8 yd downfield.,,23.0,12.4
+4981,166.2,open_receiver,opportunity,offense,#14279 WIDE OPEN: 7.3 yd separation at 10 yd depth. Pass window.,14279,25.7,33.4
+4984,166.3,open_receiver,opportunity,offense,#14281 WIDE OPEN: 8.4 yd separation at 11 yd depth. Pass window.,14281,27.3,14.6
+4990,166.5,open_receiver,opportunity,offense,#14174 WIDE OPEN: 12.0 yd separation at 21 yd depth. Pass window.,14174,35.0,18.0
+4990,166.5,int_window,warning,both,INT window: #14177 sitting in the throwing lane to #14201. Offense: don't force it. Defense: #14177 can jump this route.,"14177,14201",22.7,23.2
+4992,166.57,open_receiver,opportunity,offense,#14201 open: 3.3 yd separation at 10 yd depth. Pass window.,14201,21.5,25.2
+4993,166.6,open_receiver,opportunity,offense,#14306 open: 4.5 yd separation at 9 yd depth. Pass window.,14306,20.5,13.7
+4995,166.67,int_window,warning,both,INT window: #14177 sitting in the throwing lane to #14281. Offense: don't force it. Defense: #14177 can jump this route.,"14177,14281",24.5,24.5
+4995,166.67,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #14306 is closest to attack it.,,18.0,8.8
+4996,166.7,int_window,warning,both,INT window: #14278 sitting in the throwing lane to #14183. Offense: don't force it. Defense: #14278 can jump this route.,"14278,14183",20.1,20.7
+4998,166.77,open_receiver,opportunity,offense,#14183 open: 3.7 yd separation at 10 yd depth. Pass window.,14183,20.8,23.1
+4999,166.8,int_window,warning,both,INT window: #14180 sitting in the throwing lane to #14183. Offense: don't force it. Defense: #14180 can jump this route.,"14180,14183",20.3,21.8
+5000,166.83,soft_spot,warning,defense,Coverage hole: 7 yd of empty space 6 yd downfield. #14183 is closest to attack it.,,21.0,29.3
+5003,166.93,open_receiver,opportunity,offense,#14342 WIDE OPEN: 6.8 yd separation at 9 yd depth. Pass window.,14342,19.7,12.9
+5003,166.93,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 8 yd downfield. #14201 is closest to attack it.,,23.0,29.8
+5004,166.97,int_window,warning,both,INT window: #14180 sitting in the throwing lane to #14306. Offense: don't force it. Defense: #14180 can jump this route.,"14180,14306",17.9,20.8
+5005,167.0,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 9 yd downfield. #14342 is closest to attack it.,,24.0,13.6
+5009,167.13,open_receiver,opportunity,offense,#14185 open: 4.8 yd separation at 5 yd depth. Pass window.,14185,14.5,15.2
+5017,167.4,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #14183 is closest to attack it.,,18.0,26.9
+5025,167.67,int_window,warning,both,INT window: #14178 sitting in the throwing lane to #14183. Offense: don't force it. Defense: #14178 can jump this route.,"14178,14183",14.7,23.1
+5026,167.7,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 11 yd downfield. #14281 is closest to attack it.,,26.0,10.8
+5029,167.8,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 3 yd downfield. #14183 is closest to attack it.,,18.0,3.2
+5039,168.13,open_receiver,opportunity,offense,#14530 open: 4.1 yd separation at 8 yd depth. Pass window.,14530,33.5,22.6
+5039,168.13,open_receiver,opportunity,offense,#14491 open: 4.2 yd separation at 6 yd depth. Pass window.,14491,20.2,25.2
+5040,168.17,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 8 yd downfield. #14183 is closest to attack it.,,23.0,32.7
+5041,168.2,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 20 yd downfield. #14281 is closest to attack it.,,35.0,12.8
+5042,168.23,open_receiver,opportunity,offense,#14510 WIDE OPEN: 5.6 yd separation at 6 yd depth. Pass window.,14510,21.1,18.3
+5042,168.23,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 20 yd downfield. #14530 is closest to attack it.,,35.0,4.0
+5043,168.27,int_window,warning,both,INT window: #14411 sitting in the throwing lane to #14510. Offense: don't force it. Defense: #14411 can jump this route.,"14411,14510",15.4,18.8
+5044,168.3,open_receiver,opportunity,offense,#14555 open: 5.0 yd separation at 5 yd depth. Pass window.,14555,21.4,21.3
+5045,168.33,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 3 yd downfield. #14491 is closest to attack it.,,18.0,13.7
+5050,168.5,open_receiver,opportunity,offense,#14598 open: 4.4 yd separation at 5 yd depth. Pass window.,14598,21.4,29.9
+5050,168.5,soft_spot,warning,defense,Coverage hole: 24 yd of empty space 17 yd downfield. #14530 is closest to attack it.,,32.0,1.9
+5051,168.54,soft_spot,warning,defense,Coverage hole: 23 yd of empty space 22 yd downfield. #14530 is closest to attack it.,,37.0,2.1
+5054,168.64,open_receiver,opportunity,offense,#14178 WIDE OPEN: 8.0 yd separation at 3 yd depth. Pass window.,14178,28.2,31.8
+5054,168.64,int_window,warning,both,INT window: #14385 sitting in the throwing lane to #14178. Offense: don't force it. Defense: #14385 can jump this route.,"14385,14178",22.1,26.8
+5059,168.8,open_receiver,opportunity,offense,#14653 open: 4.9 yd separation at 12 yd depth. Pass window.,14653,35.7,30.9
+5061,168.87,open_receiver,opportunity,offense,#14660 WIDE OPEN: 10.7 yd separation at 6 yd depth. Pass window.,14660,23.6,13.2
+5062,168.9,open_receiver,opportunity,offense,#14403 WIDE OPEN: 11.4 yd separation at 5 yd depth. Pass window.,14403,25.0,33.0
+5063,168.94,int_window,warning,both,INT window: #14396 sitting in the throwing lane to #14491. Offense: don't force it. Defense: #14396 can jump this route.,"14396,14491",35.2,25.2
+5067,169.07,open_receiver,opportunity,offense,#14183 WIDE OPEN: 11.9 yd separation at 19 yd depth. Pass window.,14183,45.6,31.1
+5067,169.07,open_receiver,opportunity,offense,#14470 WIDE OPEN: 8.5 yd separation at 4 yd depth. Pass window.,14470,23.3,26.6
+5067,169.07,int_window,warning,both,INT window: #14687 sitting in the throwing lane to #14491. Offense: don't force it. Defense: #14687 can jump this route.,"14687,14491",35.6,23.3
+5067,169.07,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 5 yd downfield. #14403 is closest to attack it.,,20.0,33.0
+5069,169.14,open_receiver,opportunity,offense,#14697 open: 4.4 yd separation at 16 yd depth. Pass window.,14697,45.7,35.4
+5069,169.14,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 5 yd downfield. #14403 is closest to attack it.,,20.0,31.6
+5071,169.2,int_window,warning,both,INT window: #14653 sitting in the throwing lane to #14697. Offense: don't force it. Defense: #14653 can jump this route.,"14653,14697",36.5,26.8
+5073,169.27,int_window,warning,both,INT window: #14701 sitting in the throwing lane to #14403. Offense: don't force it. Defense: #14701 can jump this route.,"14701,14403",31.8,21.1
+5073,169.27,int_window,warning,both,INT window: #14701 sitting in the throwing lane to #14697. Offense: don't force it. Defense: #14701 can jump this route.,"14701,14697",31.8,21.1
+5074,169.3,int_window,warning,both,INT window: #14653 sitting in the throwing lane to #14183. Offense: don't force it. Defense: #14653 can jump this route.,"14653,14183",42.3,26.0
+5074,169.3,open_receiver,opportunity,offense,#14701 WIDE OPEN: 8.6 yd separation at 7 yd depth. Pass window.,14701,32.2,22.9
+5075,169.34,int_window,warning,both,INT window: #14701 sitting in the throwing lane to #14510. Offense: don't force it. Defense: #14701 can jump this route.,"14701,14510",30.7,23.9
+5075,169.34,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 9 yd downfield. #14403 is closest to attack it.,,24.0,32.4
+5137,171.4,soft_spot,warning,defense,Coverage hole: 15 yd of empty space 9 yd downfield.,,24.0,4.5
+5138,171.44,open_receiver,opportunity,offense,#15010 WIDE OPEN: 7.8 yd separation at 15 yd depth. Pass window.,15010,30.4,23.4
+5138,171.44,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 9 yd downfield. #15010 is closest to attack it.,,24.0,14.5
+5160,172.17,open_receiver,opportunity,offense,#15011 open: 3.2 yd separation at 12 yd depth. Pass window.,15011,26.4,27.2
+5160,172.17,catch_window,opportunity,offense,Ball in the air to #15011: receiver wins the race to the catch point.,15011,7.8,27.7
+5161,172.21,int_window,warning,both,INT window: #15015 sitting in the throwing lane to #15011. Offense: don't force it. Defense: #15015 can jump this route.,"15015,15011",23.8,26.2
+5162,172.24,catch_window,opportunity,offense,Ball in the air to #15010: receiver wins the race to the catch point.,15010,29.1,25.6
+5163,172.27,open_receiver,opportunity,offense,#15013 WIDE OPEN: 8.4 yd separation at 15 yd depth. Pass window.,15013,29.4,20.9
+5166,172.37,open_receiver,opportunity,offense,#15009 WIDE OPEN: 11.9 yd separation at 19 yd depth. Pass window.,15009,33.9,21.7
+5173,172.61,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 7 yd downfield. #15010 is closest to attack it.,,22.0,14.0
+5177,172.74,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 3 yd downfield. #15013 is closest to attack it.,,18.0,35.5
+5182,172.91,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 9 yd downfield. #15010 is closest to attack it.,,24.0,36.9
+5185,173.01,open_receiver,opportunity,offense,#15202 WIDE OPEN: 18.5 yd separation at 14 yd depth. Pass window.,15202,27.6,10.9
+5191,173.21,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 5 yd downfield. #15013 is closest to attack it.,,20.0,19.7
+5192,173.24,open_receiver,opportunity,offense,#15268 WIDE OPEN: 16.6 yd separation at 10 yd depth. Pass window.,15268,29.7,19.5
+5196,173.37,open_receiver,opportunity,offense,#15095 WIDE OPEN: 10.5 yd separation at 10 yd depth. Pass window.,15095,25.7,25.7
+5197,173.41,soft_spot,warning,defense,Coverage hole: 8 yd of empty space 5 yd downfield. #15013 is closest to attack it.,,20.0,38.4
+5204,173.64,open_receiver,opportunity,offense,#15369 WIDE OPEN: 7.5 yd separation at 8 yd depth. Pass window.,15369,24.0,30.4
+5205,173.67,open_receiver,opportunity,offense,#15380 WIDE OPEN: 14.9 yd separation at 14 yd depth. Pass window.,15380,34.5,23.8
+5205,173.67,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 12 yd downfield. #15380 is closest to attack it.,,27.0,20.2
+5206,173.71,open_receiver,opportunity,offense,#15391 open: 3.8 yd separation at 6 yd depth. Pass window.,15391,14.5,38.7
+5208,173.77,int_window,warning,both,INT window: #15015 sitting in the throwing lane to #15369. Offense: don't force it. Defense: #15015 can jump this route.,"15015,15369",19.5,29.4
+5208,173.77,int_window,warning,both,INT window: #15018 sitting in the throwing lane to #15391. Offense: don't force it. Defense: #15018 can jump this route.,"15018,15391",17.2,36.8
+5208,173.77,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 12 yd downfield. #15391 is closest to attack it.,,27.0,41.0
+5210,173.84,open_receiver,opportunity,offense,#15432 WIDE OPEN: 15.4 yd separation at 16 yd depth. Pass window.,15432,37.4,28.3
+5216,174.04,int_window,warning,both,INT window: #15505 sitting in the throwing lane to #15369. Offense: don't force it. Defense: #15505 can jump this route.,"15505,15369",20.5,28.9
+5217,174.07,int_window,warning,both,INT window: #15505 sitting in the throwing lane to #15380. Offense: don't force it. Defense: #15505 can jump this route.,"15505,15380",22.6,28.5
+5218,174.11,int_window,warning,both,INT window: #15018 sitting in the throwing lane to #15015. Offense: don't force it. Defense: #15018 can jump this route.,"15018,15015",12.3,38.9
+5218,174.11,open_receiver,opportunity,offense,#15513 WIDE OPEN: 6.4 yd separation at 4 yd depth. Pass window.,15513,13.4,22.7
+5220,174.17,open_receiver,opportunity,offense,#15015 open: 5.0 yd separation at 3 yd depth. Pass window.,15015,13.4,30.8
+5223,174.27,open_receiver,opportunity,offense,#15013 WIDE OPEN: 25.1 yd separation at 14 yd depth. Pass window.,15013,22.9,41.2
+5229,174.47,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 7 yd downfield. #15013 is closest to attack it.,,22.0,30.7
+5230,174.51,int_window,warning,both,INT window: #15505 sitting in the throwing lane to #15013. Offense: don't force it. Defense: #15505 can jump this route.,"15505,15013",15.2,27.9
+5232,174.57,soft_spot,warning,defense,Coverage hole: 13 yd of empty space 3 yd downfield. #15380 is closest to attack it.,,18.0,25.1
+5235,174.67,int_window,warning,both,INT window: #15604 sitting in the throwing lane to #15432. Offense: don't force it. Defense: #15604 can jump this route.,"15604,15432",20.3,16.8
+5238,174.77,open_receiver,opportunity,offense,#15614 WIDE OPEN: 8.0 yd separation at 3 yd depth. Pass window.,15614,19.7,8.7
+5242,174.91,soft_spot,warning,defense,Coverage hole: 16 yd of empty space 3 yd downfield. #15614 is closest to attack it.,,18.0,16.0
+5247,175.07,open_receiver,opportunity,offense,#15616 WIDE OPEN: 15.0 yd separation at 3 yd depth. Pass window.,15616,21.3,10.4
+5250,175.18,soft_spot,warning,defense,Coverage hole: 12 yd of empty space 8 yd downfield. #15013 is closest to attack it.,,23.0,24.3
+5251,175.21,open_receiver,opportunity,offense,#15645 open: 4.4 yd separation at 6 yd depth. Pass window.,15645,21.0,-1.0
+5251,175.21,soft_spot,warning,defense,Coverage hole: 10 yd of empty space 5 yd downfield. #15013 is closest to attack it.,,20.0,22.0
+5255,175.34,open_receiver,opportunity,offense,#15655 WIDE OPEN: 8.5 yd separation at 3 yd depth. Pass window.,15655,25.6,1.6
+5256,175.38,soft_spot,warning,defense,Coverage hole: 9 yd of empty space 3 yd downfield. #15655 is closest to attack it.,,18.0,2.2
+5259,175.48,soft_spot,warning,defense,Coverage hole: 11 yd of empty space 9 yd downfield. #15432 is closest to attack it.,,24.0,32.2
+5261,175.54,int_window,warning,both,INT window: #15674 sitting in the throwing lane to #15432. Offense: don't force it. Defense: #15674 can jump this route.,"15674,15432",20.7,12.5
+5261,175.54,int_window,warning,both,INT window: #15684 sitting in the throwing lane to #15655. Offense: don't force it. Defense: #15684 can jump this route.,"15684,15655",16.9,7.9
+5268,175.78,soft_spot,warning,defense,Coverage hole: 20 yd of empty space 12 yd downfield. #15432 is closest to attack it.,,27.0,32.5
+5272,175.91,open_receiver,opportunity,offense,#15432 WIDE OPEN: 5.6 yd separation at 15 yd depth. Pass window.,15432,26.8,25.0
+5272,175.91,soft_spot,warning,defense,Coverage hole: 14 yd of empty space 13 yd downfield. #15432 is closest to attack it.,,28.0,32.5
+5276,176.04,open_receiver,opportunity,offense,#15018 open: 3.2 yd separation at 4 yd depth. Pass window.,15018,27.0,26.3
+5276,176.04,open_receiver,opportunity,offense,#15693 WIDE OPEN: 11.5 yd separation at 3 yd depth. Pass window.,15693,20.6,-0.6

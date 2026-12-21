@@ -1,17 +1,5 @@
 [
  {
-  "id": "bills-vs-bears-josh-allen-top-plays",
-  "title": "Bills vs Bears: Josh Allen top plays",
-  "description": "Week 15 highlights (video: Buffalo Bills). Every play read from the snap: coverage shell, open receivers, INT windows.",
-  "tag": "Game film"
- },
- {
-  "id": "49ers-vs-chargers-game-highlights",
-  "title": "49ers vs Chargers: game highlights",
-  "description": "Week 15 highlights (video: San Francisco 49ers). Every play read from the snap: coverage shell, open receivers, INT windows.",
-  "tag": "Game film"
- },
- {
   "id": "demo-pass-play",
   "title": "Demo pass play",
   "description": "Generated play: two-high shell, a safety bites outside and the slot runs into the hole. Shows open receivers, INT windows and the coverage hole.",
@@ -22,5 +10,17 @@
   "title": "Tracking-data play (top-down)",
   "description": "The same reads from player-tracking data, the format the NFL publishes for real games. Generated sample, not a real play.",
   "tag": "Tracking data"
+ },
+ {
+  "id": "49ers-vs-chargers-game-highlights",
+  "title": "49ers vs Chargers: game highlights",
+  "description": "Week 15 highlights (video: San Francisco 49ers). Every play read from the snap: coverage shell, open receivers, INT windows.",
+  "tag": "Game film"
+ },
+ {
+  "id": "bills-vs-bears-josh-allen-top-plays",
+  "title": "Bills vs Bears: Josh Allen top plays",
+  "description": "Week 15 highlights (video: Buffalo Bills). Every play read from the snap: coverage shell, open receivers, INT windows.",
+  "tag": "Game film"
  }
 ]

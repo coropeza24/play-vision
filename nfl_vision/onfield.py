@@ -59,6 +59,35 @@ def field_edges(frame: np.ndarray, return_mask: bool = False):
     return top_s / sh, (bot_s + 1) / sh, ok
 
 
+def far_sideline(frame: np.ndarray):
+    """The painted white sideline on the far side, as a function x -> y (pixels),
+    or None. In broadcast wide shots it is a long, nearly flat white line near the
+    top; coaches, players on the bench and crews stand beyond it, often on turf."""
+    h, w = frame.shape[:2]
+    sw, sh = 640, max(8, int(round(h * 640 / w)))
+    small = cv2.resize(frame, (sw, sh), interpolation=cv2.INTER_AREA)
+    hsv = cv2.cvtColor(small, cv2.COLOR_BGR2HSV)
+    white = cv2.inRange(hsv, (0, 0, 170), (180, 60, 255))
+    lines = cv2.HoughLinesP(white, 1, np.pi / 360, 80, minLineLength=int(sw * 0.4), maxLineGap=25)
+    if lines is None:
+        return None
+    best = None
+    for x1, y1, x2, y2 in lines.reshape(-1, 4).astype(float):
+        ang = abs(np.degrees(np.arctan2(y2 - y1, x2 - x1)))
+        ang = min(ang, 180 - ang)
+        ymid = (y1 + y2) / 2
+        if ang > 12 or ymid > sh * 0.30:
+            continue
+        if best is None or ymid > best[0]:          # the lowest one = the edge of the field
+            best = (ymid, x1, y1, x2, y2)
+    if best is None:
+        return None
+    _, x1, y1, x2, y2 = best
+    k = (y2 - y1) / (x2 - x1) if x2 != x1 else 0.0
+    sx = w / sw
+    return lambda x: (y1 + k * (x / sx - x1)) * sx
+
+
 def ref_features(frame: np.ndarray, bbox: np.ndarray) -> tuple[float, float, float] | None:
     """(black share of the shirt, white share of the shirt, black share of the pants).
     Officials: striped shirt (both black and white) and black pants. Players' pants
@@ -90,6 +119,8 @@ class OnFieldFilter:
         self.off_votes: dict[int, Counter] = defaultdict(Counter)
         self.ref_feats: dict[int, list] = defaultdict(lambda: [0.0, 0.0, 0.0, 0])
         self.forced_refs: set[int] = set()
+        self.beyond_line: Counter = Counter()
+        self.graphic: set[int] = set()
         self.dropped: Counter = Counter()
         self.close_up = False
 
@@ -97,6 +128,8 @@ class OnFieldFilter:
         self.off_votes.clear()
         self.ref_feats.clear()
         self.forced_refs.clear()
+        self.beyond_line.clear()
+        self.graphic.clear()
 
     def _majority(self, votes: Counter, min_n: int = 2) -> bool:
         n = votes[True] + votes[False]
@@ -106,12 +139,13 @@ class OnFieldFilter:
         """Vote off-field / referee for every person box in this frame."""
         H, W = frame.shape[:2]
         top, bot, ok, g = field_edges(frame, return_mask=True)
+        line = far_sideline(frame)
         sh = g.shape[0]
         people = [d for d in dets if d.cls != "ball"]
         if not people:
             self.close_up = False
             return
-        close_up = float(np.median([d.bbox[3] - d.bbox[1] for d in people])) > 0.22 * H
+        close_up = float(np.median([d.bbox[3] - d.bbox[1] for d in people])) > 0.26 * H
         self.close_up = close_up
         for d in people:
             if d.cls == "referee":
@@ -132,10 +166,26 @@ class OnFieldFilter:
             around = g[max(0, row - 2):row + 3, max(0, col - 4):col + 5]
             no_turf = around.size > 0 and around.mean() < 0.15
             outside = bool(no_turf and (y > 0.88 or y < 0.10))
+            # TV graphics (head shots in a stat box): a box at the very top or bottom of
+            # the picture with almost no turf inside it
+            x1, y1, x2, y2 = d.bbox
+            if y1 > 0.72 * H and (y2 - y1) < 1.3 * (x2 - x1):
+                self.off_votes[d.track_id][True] += 2   # head-and-shoulders shot in the score bar
+                self.graphic.add(d.track_id)
+                continue
+            if y2 > 0.9 * H or y1 < 0.08 * H:
+                bx = g[int(y1 / H * sh):int(np.ceil(y2 / H * sh)), int(x1 / W * SMALL_W):int(np.ceil(x2 / W * SMALL_W))]
+                if bx.size and bx.mean() < 0.08:
+                    self.off_votes[d.track_id][True] += 2
+                    continue
             if ok[col]:
                 # far sideline: feet above the top edge of the turf. (The bottom edge is
                 # often the score bar, so the near side relies on the no-turf check.)
                 outside = outside or y < top[col] - self.edge_tol
+            if line is not None and fy < line(fx) - self.edge_tol * H:
+                self.beyond_line[d.track_id] += 1          # beyond the painted sideline: decisive
+                self.off_votes[d.track_id][True] += 1
+                continue
             self.off_votes[d.track_id][outside] += 1
 
     def is_ref(self, track_id: int) -> bool:
@@ -160,7 +210,8 @@ class OnFieldFilter:
             if d.cls == "referee" or self.is_ref(d.track_id):
                 self.dropped["ref"] += 1
                 continue
-            if self._majority(self.off_votes.get(d.track_id, Counter()), min_n=2):
+            if d.track_id in self.graphic or self.beyond_line[d.track_id] >= 2 or \
+                    self._majority(self.off_votes.get(d.track_id, Counter()), min_n=2):
                 self.dropped["sideline"] += 1
                 continue
             out.append(d)
