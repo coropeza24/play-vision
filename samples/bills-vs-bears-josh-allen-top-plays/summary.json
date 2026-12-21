@@ -1,0 +1,19 @@
+{
+ "offense_team": "B",
+ "direction": 1,
+ "snap_frame": 5179,
+ "shell": "2high",
+ "box": 0,
+ "insight_counts": {
+  "snap": 10,
+  "soft_spot": 263,
+  "open_receiver": 214,
+  "int_window": 144,
+  "run_lane": 17,
+  "coverage_shell": 12,
+  "light_box": 20,
+  "catch_window": 28,
+  "int_opportunity": 4
+ },
+ "plays": 39
+}
