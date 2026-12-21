@@ -30,6 +30,9 @@ from nfl_vision.synthetic import VSTRETCH, ReplayDetector, SyntheticPlay
 
 
 def run_video(video: Path, out: Path, detector=None, vstretch=1.8):
+    if isinstance(detector, str):
+        from nfl_vision.replay import DumpDetector
+        detector = DumpDetector(detector)
     cfg = PipelineConfig(realtime=False, vertical_stretch=vstretch, analyzer=AnalyzerConfig())
     pipe = PlayVisionPipeline(cfg, detector=detector)
     import time
@@ -71,7 +74,7 @@ def clip(a):
     src = Path(a.video).expanduser()
     if a.start or a.end:
         src = trim_video(src, parse_time(a.start), parse_time(a.end))
-    ins, summ = run_video(src, tmp / "annotated.mp4")
+    ins, summ = run_video(src, tmp / "annotated.mp4", a.dump)
     sid = save_sample(a.title, a.desc, a.tag, tmp / "annotated.mp4", ins, summ)
     print(f"saved {sid}: {len(ins)} insights")
 
@@ -87,6 +90,7 @@ def main():
     c.add_argument("--tag", default="Game film")
     c.add_argument("--start", default="")
     c.add_argument("--end", default="")
+    c.add_argument("--dump", default=None, help="recorded detections (dump_detections.py) instead of running YOLO")
     sub.add_parser("list")
     r = sub.add_parser("remove")
     r.add_argument("id")

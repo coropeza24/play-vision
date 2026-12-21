@@ -1,20 +1,19 @@
 {
- "offense_team": "A",
- "direction": 1,
- "snap_frame": 4746,
+ "offense_team": "B",
+ "direction": -1,
+ "snap_frame": 4743,
  "shell": "2high",
- "box": 3,
+ "box": 2,
  "rushers": 0,
  "insight_counts": {
-  "coverage_shell": 18,
-  "light_box": 32,
+  "coverage_shell": 15,
+  "light_box": 25,
   "snap": 10,
-  "soft_spot": 311,
-  "run_lane": 28,
-  "open_receiver": 212,
-  "int_window": 203,
-  "catch_window": 22,
-  "int_opportunity": 1
+  "soft_spot": 161,
+  "run_lane": 19,
+  "open_receiver": 97,
+  "int_window": 95,
+  "catch_window": 10
  },
  "plays": 27
 }

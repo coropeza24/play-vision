@@ -260,3 +260,34 @@ def test_samples_roundtrip(tmp_path):
     assert [m["id"] for m in load_manifest(tmp_path / "s")] == ["my-play"]
     got = load_sample("my-play", tmp_path / "s")
     assert got["summary"]["shell"] == "2high" and len(got["insights"]) == 1
+
+
+def test_onfield_filter_drops_sideline_and_refs():
+    import cv2
+    from nfl_vision.onfield import OnFieldFilter
+    from nfl_vision.types import Detection
+    H, W = 720, 1280
+    frame = np.zeros((H, W, 3), np.uint8)
+    frame[100:] = (40, 140, 40)                       # turf below y=100, dark stands above
+
+    def person(x, y, shirt, pants):
+        frame[y - 60:y - 32, x - 10:x + 10] = shirt
+        frame[y - 30:y, x - 8:x + 8] = pants
+        return np.array([x - 12, y - 66, x + 12, y], float)
+
+    on = person(400, 400, (40, 40, 220), (255, 255, 255))      # red shirt, white pants
+    side = person(700, 80, (40, 40, 220), (255, 255, 255))     # standing in the stands strip
+    ref_box = person(900, 450, (255, 255, 255), (10, 10, 10))  # shirt first, then stripes
+    for x in range(890, 910, 4):
+        frame[450 - 60:450 - 32, x:x + 2] = (10, 10, 10)
+    extras = [person(150 + 60 * i, 600, (40, 40, 220), (255, 255, 255)) for i in range(6)]
+    f = OnFieldFilter()
+    for _ in range(4):
+        dets = [Detection(track_id=1, cls="player", bbox=on, conf=.9),
+                Detection(track_id=2, cls="player", bbox=side, conf=.9),
+                Detection(track_id=3, cls="player", bbox=ref_box, conf=.9)] + \
+               [Detection(track_id=10 + i, cls="player", bbox=b, conf=.9) for i, b in enumerate(extras)]
+        f.mark(frame, dets)
+        kept = f.keep(dets)
+    ids = {d.track_id for d in kept}
+    assert 1 in ids and 2 not in ids and 3 not in ids

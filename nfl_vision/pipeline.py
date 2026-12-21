@@ -16,6 +16,7 @@ from .detection import filter_sideline
 from .field import FieldMapper
 from .overlay import draw_frame
 from .teams import TeamClassifier
+from .onfield import OnFieldFilter
 from .types import Detection, FrameAnalysis
 
 
@@ -43,6 +44,7 @@ class PipelineConfig:
     vertical_stretch: float = 1.8
     image_pts: Optional[list] = None     # homography calibration
     field_pts: Optional[list] = None
+    onfield_filter: bool = True          # drop refs, sideline people and extras beyond 11 per team
     analyzer: AnalyzerConfig = field(default_factory=AnalyzerConfig)
 
 
@@ -64,6 +66,7 @@ class PlayVisionPipeline:
             detector = YoloTracker(cfg.weights, conf=cfg.conf, imgsz=cfg.imgsz)
         self.detector = detector
         self.teams = team_classifier or TeamClassifier()
+        self.onfield = OnFieldFilter() if cfg.onfield_filter else None
 
     def run(self, video_path: str, out_path: Optional[str] = None) -> Iterator[StepResult]:
         cap = cv2.VideoCapture(str(video_path))
@@ -115,7 +118,12 @@ class PlayVisionPipeline:
                 run_model = (not rt) or last is None or behind < 1.0 / fps or since_model + 1 >= max_gap
                 if run_model:
                     dets = filter_sideline(self.detector(frame), H2)
+                    if self.onfield is not None:
+                        self.onfield.mark(frame, dets)
+                        dets = self.onfield.keep(dets)
                     dets = self.teams.assign(frame, dets)
+                    if self.onfield is not None:
+                        dets = self.onfield.cap(dets)
                     fa = analyzer.update(idx, dets, fm.to_field)
                     last = (dets, fa)
                     since_model = 0
